@@ -1,0 +1,227 @@
+{
+ "glaciers": 182714,
+ "area_km2": 255480.21000000002,
+ "loss_km2": -26757.46452776643,
+ "loss_pct": -10.473400083617603,
+ "share_of_product_area_same_regions": 0.5289771423715052,
+ "variants_km2": {
+  "scaling coefficient 0.027": -33765.798536089445,
+  "scaling coefficient 0.041": -22077.99776482363,
+  "two decadal steps": -26747.280808303112,
+  "exponent 1.25, same coefficient": -34340.74888807429,
+  "exponent 1.5, same coefficient": -22552.13208977799,
+  "exponent 1.25, same total volume": -18863.092120720867,
+  "exponent 1.5, same total volume": -41834.40827342354,
+  "with ice caps": -30105.04091108867,
+  "without surge-type glaciers": -26067.513591660456,
+  "glaciers above 0.5 km2": -20770.08405393878,
+  "glaciers of 0.5 km2 or less": -5987.38047382765
+ },
+ "variants_area_km2": {
+  "with ice caps": 336729.45999999996,
+  "without surge-type glaciers": 228054.114,
+  "glaciers above 0.5 km2": 233734.00400000002,
+  "glaciers of 0.5 km2 or less": 21746.206
+ },
+ "assumed_loss_km2_same_glaciers": -15797.866798000001,
+ "assumed_loss_pct_same_glaciers": -6.183597077049529,
+ "like_for_like": {
+  "regions": [
+   "Western Canada and US",
+   "Scandinavia",
+   "North Asia",
+   "Central Europe",
+   "Caucasus and Middle East",
+   "South Asia West",
+   "Low Latitudes",
+   "New Zealand"
+  ],
+  "implied_above_assumed": [
+   "Western Canada and US",
+   "Scandinavia",
+   "North Asia",
+   "Central Europe",
+   "Caucasus and Middle East",
+   "New Zealand"
+  ],
+  "factor_above_two": [
+   "Scandinavia",
+   "North Asia",
+   "Caucasus and Middle East"
+  ],
+  "implied_below_assumed": [
+   "South Asia West",
+   "Low Latitudes"
+  ],
+  "implied_loss_km2": -6825.3777488908945,
+  "assumed_loss_km2": -5501.164858000001,
+  "area_km2": 59094.776000000005,
+  "factors": {
+   "Western Canada and US": 1.68,
+   "Scandinavia": 3.97,
+   "North Asia": 2.99,
+   "Central Europe": 1.72,
+   "Caucasus and Middle East": 2.29,
+   "South Asia West": 0.59,
+   "Low Latitudes": 0.71,
+   "New Zealand": 1.36
+  },
+  "range_from_samples_loss_pct": [
+   -6.816657726459835,
+   -11.426264906510339,
+   -23.561556419040937
+  ],
+  "share_of_area": 0.23130862464846103,
+  "regions_without_tested_sample": [
+   "Western Canada and US",
+   "Low Latitudes",
+   "New Zealand"
+  ]
+ },
+ "survey_error_of_the_loss_pct": {
+  "regions independent": 3.7927583907379714,
+  "regions fully dependent": 11.566159624513652
+ },
+ "regions_without_tested_sample": {
+  "regions": [
+   "Western Canada and US",
+   "Arctic Canada South",
+   "Iceland",
+   "Russian Arctic",
+   "Central Asia",
+   "Low Latitudes",
+   "New Zealand"
+  ],
+  "share_of_area": 0.3482582936658772,
+  "share_of_loss": 0.3677724406861314
+ },
+ "range_from_samples": {
+  "wide set, assigned measure": {
+   "samples": 13,
+   "loss_km2": [
+    -17995.207874466494,
+    -27162.02707987973,
+    -47910.88480702303
+   ],
+   "loss_pct": [
+    -7.043679772482767,
+    -10.631753856738934,
+    -18.753266566918445
+   ],
+   "mean_of_inverse_ratio": 1.0674180948029162
+  },
+  "wide set, clipped measure": {
+   "samples": 13,
+   "loss_km2": [
+    -16643.678459204668,
+    -26312.613088486556,
+    -50361.476234160225
+   ],
+   "loss_pct": [
+    -6.514664466263225,
+    -10.299276444342423,
+    -19.71247645136984
+   ],
+   "mean_of_inverse_ratio": 1.0527153995304543
+  },
+  "wide set without Svalbard, assigned measure": {
+   "samples": 12,
+   "loss_km2": [
+    -16322.65152628907,
+    -23727.87799572832,
+    -30823.974447991855
+   ],
+   "loss_pct": [
+    -6.389008184347848,
+    -9.287560079791824,
+    -12.065112381108445
+   ],
+   "mean_of_inverse_ratio": 0.8793264326981611
+  },
+  "strict set, assigned measure": {
+   "samples": 7,
+   "loss_km2": [
+    -15156.42286487266,
+    -23308.48361581393,
+    -30755.43386530785
+   ],
+   "loss_pct": [
+    -5.932523252925406,
+    -9.123400836336376,
+    -12.03828424335014
+   ],
+   "mean_of_inverse_ratio": 0.8610710139174748
+  },
+  "all samples measured, assigned measure": {
+   "samples": 25,
+   "loss_km2": [
+    -20555.403688753446,
+    -31294.38507931305,
+    -52310.56336915369
+   ],
+   "loss_pct": [
+    -8.045790978782053,
+    -12.24924039294983,
+    -20.475387651025372
+   ],
+   "mean_of_inverse_ratio": 1.2106588378525667
+  },
+  "wide set without Svalbard and the Chandra-Bhaga basin, assigned measure": {
+   "samples": 11,
+   "loss_km2": [
+    -19719.148485358266,
+    -25283.495704660825,
+    -32078.985850413515
+   ],
+   "loss_pct": [
+    -7.71846417589772,
+    -9.896459574955268,
+    -12.556348630844445
+   ],
+   "mean_of_inverse_ratio": 0.9459380863582705
+  },
+  "wide set, no factor common to all regions": {
+   "samples": 13,
+   "loss_km2": [
+    -18629.0648661239,
+    -26959.030487784206,
+    -46474.30434060165
+   ],
+   "loss_pct": [
+    -7.291783917871329,
+    -10.552296981352962,
+    -18.190960599492872
+   ],
+   "mean_of_inverse_ratio": 1.0674180948029162
+  },
+  "wide set, one ratio drawn for all regions": {
+   "samples": 13,
+   "loss_km2": [
+    -3736.944149538062,
+    -25526.23822598695,
+    -93047.23304581801
+   ],
+   "loss_pct": [
+    -1.462713745827147,
+    -9.991473792035377,
+    -36.42052472315488
+   ],
+   "mean_of_inverse_ratio": 1.0674180948029162
+  },
+  "wide set, with the error of the survey": {
+   "samples": 13,
+   "loss_km2": [
+    -17865.499618382535,
+    -27174.671976367805,
+    -48336.82315248159
+   ],
+   "loss_pct": [
+    -6.992909399276967,
+    -10.636703318964628,
+    -18.91998724773304
+   ],
+   "mean_of_inverse_ratio": 1.0674180948029162
+  }
+ },
+ "effective_number_of_regions": 7.4997022289921595
+}

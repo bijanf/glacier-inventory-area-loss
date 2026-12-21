@@ -1,0 +1,58 @@
+[project]
+name = "glacier-inventory-area-loss"
+version = "1.0.0"
+description = "Mapped and volume-implied glacier area change on fixed glacier units"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Masoud Rostami" }, { name = "Bijan Fallah" }, { name = "Li-Yun Fu" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "geopandas>=0.14",
+    "shapely>=2.0",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "rasterio>=1.3",
+    "cartopy>=0.22",
+]
+
+[project.optional-dependencies]
+gee = ["earthengine-api>=0.1.380"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = [".", "scripts"]
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W",  # pycodestyle and pyflakes
+    "I",            # import order
+    "UP",           # pyupgrade
+    "B",            # flake8-bugbear
+    "NPY",          # numpy
+]
+ignore = [
+    "E501",  # line length is handled by the formatter
+    "B905",  # zip() over arrays of equal length by construction
+]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/**" = ["E402", "E701", "E702", "E731", "E741", "B007", "F841"]
+
+[tool.ruff.lint.isort]
+known-first-party = [
+    "build_polygon_pair_dataset", "evaluate_frozen_samples", "infer_global_area_change",
+    "overlay_outline_epochs", "paths", "validate_area_from_volume",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+testpaths = ["tests"]
+pythonpath = ["scripts"]

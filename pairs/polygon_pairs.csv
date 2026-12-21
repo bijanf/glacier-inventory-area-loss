@@ -1,0 +1,22 @@
+region,source,first,second,earlier
+1,Kenai Peninsula,802,799,801
+1,Kenai Peninsula,809,799,801
+1,Prince William Sound,705,706,707
+2,Western Canada,617,814,618
+3,Northern Ellesmere Island,711;712,713,
+8,Norway,611,800,725;770
+8,Northern Norway,738;739,742,733
+10,Mongolian Altai,571,804,570
+10,Mongolian Altai (2010 to 2011),571,572,570
+10,Chersky Range,382,784,
+10,Russian Altai,408,776,
+11,European Alps,818,820,
+11,European Alps,818,819,
+11,Austrian Alps (lidar inventory),602,603,532
+11,Austrian Alps (Sentinel-2 inventory),602,663;664;665;666;667;668,532
+12,Greater Caucasus,762,774,643
+12,Greater Caucasus (2011 to 2016),762,642,643
+12,Russian centre,424;426;427,782,
+14,Ladakh Range,608,609,607
+17,Patagonian Andes,764,702,
+18,New Zealand,550,773,

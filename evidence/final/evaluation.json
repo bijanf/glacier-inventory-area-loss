@@ -1,0 +1,3978 @@
+{
+ "mapping": {
+  "replicates": {
+   "n": 6,
+   "assigned": {
+    "n": 6,
+    "median": 0.21429660151821212,
+    "upper_quartile": 0.3037273149559692,
+    "min": 0.0943792350413691,
+    "max": 0.3442843210424981
+   },
+   "pct_assigned": {
+    "n": 6,
+    "median": 3.711136156984307,
+    "upper_quartile": 5.138407084883262,
+    "min": 1.6962896988434562,
+    "max": 10.859778731868609
+   },
+   "clipped": {
+    "n": 5,
+    "median": 0.2082987144166637,
+    "upper_quartile": 0.2816273826612042,
+    "min": 0.0221193880479194,
+    "max": 0.3721624117492366
+   },
+   "pct_clipped": {
+    "n": 5,
+    "median": 3.6343234007216503,
+    "upper_quartile": 9.128892244971286,
+    "min": 0.2803504971009896,
+    "max": 12.65331432468324
+   }
+  },
+  "replicates_one_per_region": {
+   "n": 5,
+   "assigned": {
+    "n": 5,
+    "median": 0.2193317780419336,
+    "upper_quartile": 0.2550206503676849,
+    "min": 0.0991323908745328,
+    "max": 0.3199628698187307
+   },
+   "pct_assigned": {
+    "n": 5,
+    "median": 4.806906935949473,
+    "upper_quartile": 5.248907134527858,
+    "min": 1.6962896988434562,
+    "max": 6.737572054943875
+   },
+   "clipped": {
+    "n": 4,
+    "median": 0.19120660031776282,
+    "upper_quartile": 0.23794776011380286,
+    "min": 0.0221193880479194,
+    "max": 0.32689489720522036
+   },
+   "pct_clipped": {
+    "n": 4,
+    "median": 3.4271107933993457,
+    "upper_quartile": 5.448518371748054,
+    "min": 0.2803504971009896,
+    "max": 10.891103284827263
+   }
+  },
+  "replicates_without_alps": {
+   "n": 4,
+   "assigned": {
+    "n": 4,
+    "median": 0.21429660151821212,
+    "upper_quartile": 0.27125620523044636,
+    "min": 0.0991323908745328,
+    "max": 0.3199628698187307
+   },
+   "pct_assigned": {
+    "n": 4,
+    "median": 3.4648862355677434,
+    "upper_quartile": 4.917406985594069,
+    "min": 1.6962896988434562,
+    "max": 5.248907134527858
+   },
+   "clipped": {
+    "n": 3,
+    "median": 0.1741144862188619,
+    "upper_quartile": 0.19120660031776282,
+    "min": 0.0221193880479194,
+    "max": 0.2082987144166637
+   },
+   "pct_clipped": {
+    "n": 3,
+    "median": 3.219898186077041,
+    "upper_quartile": 3.4271107933993457,
+    "min": 0.2803504971009896,
+    "max": 3.6343234007216503
+   }
+  },
+  "replicates_all_independent": {
+   "n": 11,
+   "assigned": {
+    "n": 11,
+    "median": 0.3442843210424981,
+    "upper_quartile": 0.7356098348283535,
+    "min": 0.0943792350413691,
+    "max": 1.1656711272648466
+   },
+   "pct_assigned": {
+    "n": 11,
+    "median": 10.859778731868609,
+    "upper_quartile": 18.345147914714822,
+    "min": 1.6962896988434562,
+    "max": 25.58858884361984
+   },
+   "clipped": {
+    "n": 10,
+    "median": 0.4321041394113277,
+    "upper_quartile": 0.7928529038881365,
+    "min": 0.0221193880479194,
+    "max": 1.1506472406683024
+   },
+   "pct_clipped": {
+    "n": 10,
+    "median": 13.032101557701843,
+    "upper_quartile": 16.44299074826488,
+    "min": 0.2803504971009896,
+    "max": 25.669391283079136
+   }
+  },
+  "shared_pairs": {
+   "n": 4,
+   "assigned": {
+    "n": 4,
+    "median": 0.26294371802481953,
+    "upper_quartile": 0.46047448131355695,
+    "min": 0.0784569004515955,
+    "max": 0.8444657865269313
+   },
+   "pct_assigned": {
+    "n": 4,
+    "median": 4.022969874107959,
+    "upper_quartile": 7.354217643505944,
+    "min": 1.2096089106642989,
+    "max": 13.01002267163518
+   },
+   "clipped": {
+    "n": 4,
+    "median": 0.34565716355918463,
+    "upper_quartile": 0.5736831803507724,
+    "min": 0.1812885781255249,
+    "max": 0.8985291143188265
+   },
+   "pct_clipped": {
+    "n": 4,
+    "median": 6.648297183233728,
+    "upper_quartile": 11.038841084552113,
+    "min": 3.343783889833241,
+    "max": 14.479572175882325
+   }
+  },
+  "shared_pairs_one_per_region": {
+   "n": 3,
+   "assigned": {
+    "n": 3,
+    "median": 0.1934100564738735,
+    "upper_quartile": 0.39094081976261097,
+    "min": 0.0784569004515955,
+    "max": 0.5884715830513484
+   },
+   "pct_assigned": {
+    "n": 3,
+    "median": 2.5769904474197185,
+    "upper_quartile": 5.908238216817704,
+    "min": 1.2096089106642989,
+    "max": 9.23948598621569
+   },
+   "clipped": {
+    "n": 3,
+    "median": 0.465401202361421,
+    "upper_quartile": 0.5026550242917984,
+    "min": 0.2259131247569482,
+    "max": 0.5399088462221757
+   },
+   "pct_clipped": {
+    "n": 3,
+    "median": 8.942117910787204,
+    "upper_quartile": 9.41702431578129,
+    "min": 3.343783889833241,
+    "max": 9.891930720775376
+   }
+  },
+  "shared_pairs_without_alps": {
+   "n": 2,
+   "assigned": {
+    "n": 2,
+    "median": 0.13593347846273449,
+    "upper_quartile": 0.164671767468304,
+    "min": 0.0784569004515955,
+    "max": 0.1934100564738735
+   },
+   "pct_assigned": {
+    "n": 2,
+    "median": 1.8932996790420087,
+    "upper_quartile": 2.2351450632308634,
+    "min": 1.2096089106642989,
+    "max": 2.5769904474197185
+   },
+   "clipped": {
+    "n": 2,
+    "median": 0.34565716355918463,
+    "upper_quartile": 0.4055291829603028,
+    "min": 0.2259131247569482,
+    "max": 0.465401202361421
+   },
+   "pct_clipped": {
+    "n": 2,
+    "median": 6.617857305304309,
+    "upper_quartile": 8.254894013039841,
+    "min": 3.343783889833241,
+    "max": 9.891930720775376
+   }
+  },
+  "shared_pairs_with_control": {
+   "n": 4,
+   "assigned": {
+    "n": 4,
+    "median": 0.28137684226729615,
+    "upper_quartile": 0.4351496210135899,
+    "min": 0.1014880323907686,
+    "max": 0.644269146232901
+   },
+   "pct_assigned": {
+    "n": 4,
+    "median": 4.022969874107959,
+    "upper_quartile": 7.354217643505944,
+    "min": 1.2096089106642989,
+    "max": 13.01002267163518
+   },
+   "clipped": {
+    "n": 4,
+    "median": 0.293458424360943,
+    "upper_quartile": 0.4332379353076237,
+    "min": 0.1398427861903362,
+    "max": 0.6933091485737636
+   },
+   "pct_clipped": {
+    "n": 4,
+    "median": 6.648297183233728,
+    "upper_quartile": 11.038841084552113,
+    "min": 3.343783889833241,
+    "max": 14.479572175882325
+   }
+  },
+  "shared_pairs_all": {
+   "n": 8,
+   "assigned": {
+    "n": 8,
+    "median": 0.5208452733585233,
+    "upper_quartile": 0.8476500900505208,
+    "min": 0.0165218574820491,
+    "max": 1.0152690667397477
+   },
+   "pct_assigned": {
+    "n": 4,
+    "median": 4.022969874107959,
+    "upper_quartile": 7.354217643505944,
+    "min": 1.2096089106642989,
+    "max": 13.01002267163518
+   },
+   "clipped": {
+    "n": 8,
+    "median": 0.5950434820072472,
+    "upper_quartile": 0.8854965800151848,
+    "min": 0.1812885781255249,
+    "max": 1.0443692913638465
+   },
+   "pct_clipped": {
+    "n": 4,
+    "median": 6.648297183233728,
+    "upper_quartile": 11.038841084552113,
+    "min": 3.343783889833241,
+    "max": 14.479572175882325
+   }
+  }
+ },
+ "sets": {
+  "strict": {
+   "n": 7,
+   "samples": [
+    "Kenai Peninsula",
+    "Arctic Canada North",
+    "Greater Caucasus",
+    "European Alps",
+    "Scandinavia",
+    "Juneau Icefield",
+    "Chandra-Bhaga basin"
+   ],
+   "a_screen": {
+    "n": 7,
+    "within_band": 5,
+    "median": 0.08125800321900677,
+    "upper_quartile": 0.25717507341052176,
+    "mean": 0.3799261877875474,
+    "max": 1.9200594784353027,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.13303859829920534,
+       -0.25086559221160765,
+       0.23804023517871714
+      ],
+      "upper_quartile": [
+       -0.04655224154544746,
+       -0.2568203814209603,
+       1.63669418790407
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.18168571480581275,
+       -0.7632077833079245,
+       0.23845922848761872
+      ],
+      "upper_quartile": [
+       -0.2032994079030352,
+       -0.7632077833079245,
+       1.5638854894481646
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       6,
+       5
+      ],
+      "median": [
+       -0.13303859829920534,
+       -0.24285837785503303,
+       0.7863621393089426
+      ],
+      "upper_quartile": [
+       -0.04655224154544746,
+       -0.2435574132640709,
+       1.63669418790407
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       6,
+       3
+      ],
+      "median": [
+       -0.18168571480581275,
+       -0.47786386150649984,
+       0.767064741128177
+      ],
+      "upper_quartile": [
+       -0.2032994079030352,
+       -0.7632077833079245,
+       1.4595849971217456
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.1889996616520542,
+    "pct_upper_quartile": 3.3344789003473467,
+    "pct_max": 8.248216096280359,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.522136495332253,
+       -6.8653432715461795,
+       1.2605373542957747
+      ],
+      "upper_quartile": [
+       -1.8039281845359154,
+       -8.462419937804896,
+       3.4466940362784966
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -2.833970212455905,
+       -11.821023009983126,
+       1.7363531318563434
+      ],
+      "upper_quartile": [
+       -4.019738743158597,
+       -11.821023009983126,
+       3.069279682830955
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 9827,
+     "glaciers_of_the_product": 10020,
+     "ice_km2": 23054.73412136766,
+     "mapped": -0.6111157831817522,
+     "implied": -0.6345099406871975,
+     "ratio": 1.038281055978696,
+     "ci95": [
+      0.953,
+      1.137
+     ],
+     "ratio_c_range": [
+      0.8552645606377159,
+      1.3175394646361853
+     ]
+    },
+    "size_classes": [
+     {
+      "set": "strict",
+      "variant": "a_screen",
+      "size": "<=0.5",
+      "n": 5796,
+      "ice_km2": 1069.4042403368999,
+      "mapped": -2.493594762166748,
+      "implied": -2.235275239836403,
+      "ci95_lo": 0.787,
+      "ci95_hi": 1.029
+     },
+     {
+      "set": "strict",
+      "variant": "a_screen",
+      "size": "0.5-1",
+      "n": 1443,
+      "ice_km2": 1023.9519249721234,
+      "mapped": -1.821838762595021,
+      "implied": -1.6057786040835047,
+      "ci95_lo": 0.789,
+      "ci95_hi": 0.99
+     },
+     {
+      "set": "strict",
+      "variant": "a_screen",
+      "size": "1-2",
+      "n": 1068,
+      "ice_km2": 1506.402628138723,
+      "mapped": -1.3420900604957064,
+      "implied": -1.3122527831598063,
+      "ci95_lo": 0.882,
+      "ci95_hi": 1.087
+     },
+     {
+      "set": "strict",
+      "variant": "a_screen",
+      "size": "2-5",
+      "n": 859,
+      "ice_km2": 2644.882524393672,
+      "mapped": -0.9626463422946493,
+      "implied": -0.9991306057713335,
+      "ci95_lo": 0.938,
+      "ci95_hi": 1.167
+     },
+     {
+      "set": "strict",
+      "variant": "a_screen",
+      "size": "5-20",
+      "n": 503,
+      "ice_km2": 4896.248640836264,
+      "mapped": -0.5691793759838173,
+      "implied": -0.6637459762089024,
+      "ci95_lo": 1.027,
+      "ci95_hi": 1.313
+     },
+     {
+      "set": "strict",
+      "variant": "a_screen",
+      "size": ">20",
+      "n": 158,
+      "ice_km2": 11913.844162689978,
+      "mapped": -0.18485364756940123,
+      "implied": -0.2286898818023754,
+      "ci95_lo": 1.06,
+      "ci95_hi": 1.419
+     }
+    ]
+   },
+   "a_none": {
+    "n": 7,
+    "within_band": 5,
+    "median": 0.09894676305827932,
+    "upper_quartile": 0.28409337167216897,
+    "mean": 0.3938097328242605,
+    "max": 1.9001273404958636,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.1153498384599328,
+       -0.25130834678261155,
+       0.24680560521709305
+      ],
+      "upper_quartile": [
+       -0.019633943283800248,
+       -0.23925719517827693,
+       1.6167620499646307
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.1639969549665402,
+       -0.745519023468652,
+       0.24722459852599463
+      ],
+      "upper_quartile": [
+       -0.17638110964138798,
+       -0.745519023468652,
+       1.5439533515087258
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       6,
+       5
+      ],
+      "median": [
+       -0.1153498384599328,
+       -0.23616222677153145,
+       0.7958102921820012
+      ],
+      "upper_quartile": [
+       -0.019633943283800248,
+       -0.2331768323723351,
+       1.6167620499646307
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       6,
+       3
+      ],
+      "median": [
+       -0.1639969549665402,
+       -0.44648386834440434,
+       0.7796342854009166
+      ],
+      "upper_quartile": [
+       -0.17638110964138798,
+       -0.745519023468652,
+       1.4396528591823068
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.4384455890437486,
+    "pct_upper_quartile": 4.000378646517298,
+    "pct_max": 8.32870108712922,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.2726905679405585,
+       -6.615897344154485,
+       1.9251992856795104
+      ],
+      "upper_quartile": [
+       -1.1380284383659642,
+       -8.066768416873908,
+       3.7551003214239262
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -2.5845242850642105,
+       -11.571577082591432,
+       2.2726807112983427
+      ],
+      "upper_quartile": [
+       -3.353838996988646,
+       -11.571577082591432,
+       3.5047485474920146
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 11411,
+     "glaciers_of_the_product": 11644,
+     "ice_km2": 23434.128730187214,
+     "mapped": -0.6400695857843369,
+     "implied": -0.6497166779700454,
+     "ratio": 1.0150719428011674,
+     "ci95": [
+      0.928,
+      1.114
+     ],
+     "ratio_c_range": [
+      0.8365660610972072,
+      1.2870112341401556
+     ]
+    }
+   },
+   "c_screen": {
+    "n": 7,
+    "within_band": 4,
+    "median": 0.19730324458101514,
+    "upper_quartile": 0.31082478439091626,
+    "mean": 0.4837463503994016,
+    "max": 2.425527722253048,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.010995469835648558,
+       -0.2375395227791346,
+       0.24074075621065155
+      ],
+      "upper_quartile": [
+       0.02919740172971208,
+       -0.20674578148777917,
+       2.1439003395918435
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.1483539189781695,
+       -0.7012258697378114,
+       0.15518857308202502
+      ],
+      "upper_quartile": [
+       -0.2628583959598561,
+       -0.7296582416028286,
+       1.960126519891627
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       6,
+       4
+      ],
+      "median": [
+       -0.010995469835648558,
+       -0.22214265213345688,
+       1.1105311907269506
+      ],
+      "upper_quartile": [
+       0.02919740172971208,
+       -0.18065778176123048,
+       2.1439003395918435
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       6,
+       3
+      ],
+      "median": [
+       -0.1483539189781695,
+       -0.4213133424793514,
+       0.9657583198578469
+      ],
+      "upper_quartile": [
+       -0.2628583959598561,
+       -0.7012258697378114,
+       1.960126519891627
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.3493488853514903,
+    "pct_upper_quartile": 3.5767529421819955,
+    "pct_max": 10.058525284163734,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.28497451537016,
+       -11.30396543933175,
+       2.440171213433321
+      ],
+      "upper_quartile": [
+       -5.552139302789291,
+       -11.30396543933175,
+       4.025856542919666
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -5.298948297882237,
+       -13.130223290530834,
+       1.0283205281375989
+      ],
+      "upper_quartile": [
+       -7.462088142370117,
+       -13.130223290530834,
+       3.8410910833046255
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 10012,
+     "glaciers_of_the_product": 10205,
+     "ice_km2": 22398.229561669526,
+     "mapped": -0.6138424222643466,
+     "implied": -0.6611858962407458,
+     "ratio": 1.077126428964877,
+     "ci95": [
+      0.986,
+      1.196
+     ],
+     "ratio_c_range": [
+      0.8871458800705322,
+      1.3669138662302154
+     ]
+    },
+    "size_classes": [
+     {
+      "set": "strict",
+      "variant": "c_screen",
+      "size": "<=0.5",
+      "n": 6103,
+      "ice_km2": 1104.4170741940534,
+      "mapped": -2.62136610206785,
+      "implied": -2.3019373850069758,
+      "ci95_lo": 0.779,
+      "ci95_hi": 0.985
+     },
+     {
+      "set": "strict",
+      "variant": "c_screen",
+      "size": "0.5-1",
+      "n": 1413,
+      "ice_km2": 997.6068146069648,
+      "mapped": -1.8551791422470316,
+      "implied": -1.6810166332282737,
+      "ci95_lo": 0.809,
+      "ci95_hi": 1.029
+     },
+     {
+      "set": "strict",
+      "variant": "c_screen",
+      "size": "1-2",
+      "n": 1025,
+      "ice_km2": 1442.8432052802652,
+      "mapped": -1.3551445314361288,
+      "implied": -1.3785538525013095,
+      "ci95_lo": 0.917,
+      "ci95_hi": 1.143
+     },
+     {
+      "set": "strict",
+      "variant": "c_screen",
+      "size": "2-5",
+      "n": 831,
+      "ice_km2": 2555.55676017591,
+      "mapped": -0.981929283813299,
+      "implied": -1.0357436980086678,
+      "ci95_lo": 0.946,
+      "ci95_hi": 1.203
+     },
+     {
+      "set": "strict",
+      "variant": "c_screen",
+      "size": "5-20",
+      "n": 485,
+      "ice_km2": 4723.15660708478,
+      "mapped": -0.5602426812608281,
+      "implied": -0.6852397030223925,
+      "ci95_lo": 1.088,
+      "ci95_hi": 1.405
+     },
+     {
+      "set": "strict",
+      "variant": "c_screen",
+      "size": ">20",
+      "n": 155,
+      "ice_km2": 11574.649100327555,
+      "mapped": -0.16349624222024242,
+      "implied": -0.23479481439665487,
+      "ci95_lo": 1.275,
+      "ci95_hi": 1.642
+     }
+    ]
+   },
+   "c_none": {
+    "n": 7,
+    "within_band": 4,
+    "median": 0.24015981798281097,
+    "upper_quartile": 0.3144125721037183,
+    "mean": 0.5041052505158711,
+    "max": 2.427258393173757,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       0.03186110356614727,
+       -0.20507558456899802,
+       0.26331899545877974
+      ],
+      "upper_quartile": [
+       0.03278518944251413,
+       -0.17550905758003565,
+       2.1456310105125525
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.10549734557637366,
+       -0.6583692963360156,
+       0.13978590925950093
+      ],
+      "upper_quartile": [
+       -0.25927060824705406,
+       -0.7018757601496256,
+       1.961857190812336
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       6,
+       4
+      ],
+      "median": [
+       0.03186110356614727,
+       -0.17375905782950146,
+       1.1254103911616202
+      ],
+      "upper_quartile": [
+       0.03278518944251413,
+       -0.15287530030802754,
+       2.1456310105125525
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       6,
+       3
+      ],
+      "median": [
+       -0.10549734557637366,
+       -0.3874658773336083,
+       0.9880519420190993
+      ],
+      "upper_quartile": [
+       -0.25927060824705406,
+       -0.6583692963360156,
+       1.961857190812336
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 2.3081828106457003,
+    "pct_upper_quartile": 4.314404848968592,
+    "pct_max": 10.196689180345064,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.32614059007595,
+       -10.34513151403754,
+       2.7562349252630907
+      ],
+      "upper_quartile": [
+       -4.814487396002694,
+       -10.457822560983633,
+       4.674558541882043
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.340114372588028,
+       -12.171389365236625,
+       2.187560629881023
+      ],
+      "upper_quartile": [
+       -6.7244362355835205,
+       -12.284080412182718,
+       4.023298402105422
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 11617,
+     "glaciers_of_the_product": 11850,
+     "ice_km2": 22756.834237019608,
+     "mapped": -0.6427642465938332,
+     "implied": -0.679454587694432,
+     "ratio": 1.0570821126019843,
+     "ci95": [
+      0.965,
+      1.169
+     ],
+     "ratio_c_range": [
+      0.8713152220090207,
+      1.340110554540923
+     ]
+    }
+   },
+   "a_screen_nulls": {
+    "relation": 0.3799261877875474,
+    "thinning_of_the_others": 0.5978035803476764,
+    "size_only": 0.5750755959920664,
+    "samples_where_relation_is_nearest": 5
+   },
+   "c_screen_nulls": {
+    "relation": 0.4837463503994016,
+    "thinning_of_the_others": 0.781270036714572,
+    "size_only": 0.72892619008101,
+    "samples_where_relation_is_nearest": 6
+   }
+  },
+  "strict_without_chandra_bhaga": {
+   "n": 6,
+   "samples": [
+    "Kenai Peninsula",
+    "Arctic Canada North",
+    "Greater Caucasus",
+    "European Alps",
+    "Scandinavia",
+    "Juneau Icefield"
+   ],
+   "a_screen": {
+    "n": 6,
+    "within_band": 5,
+    "median": 0.07710449196369765,
+    "upper_quartile": 0.1252825807077694,
+    "mean": 0.12323730601292147,
+    "max": 0.3743927069503532,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.13719210955451447,
+       -0.2591726147222259,
+       0.05425722828383267
+      ],
+      "upper_quartile": [
+       -0.17844473424819982,
+       -0.2651030734511459,
+       0.14221133751169815
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.18583922606112188,
+       -0.7673612945632337,
+       0.0344152986108065
+      ],
+      "upper_quartile": [
+       -0.3351919006057875,
+       -0.7715148058185428,
+       0.10769897454364313
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       5,
+       5
+      ],
+      "median": [
+       -0.13719210955451447,
+       -0.24701188911034216,
+       -0.017874387655526028
+      ],
+      "upper_quartile": [
+       -0.17844473424819982,
+       -0.2591726147222259,
+       0.0837881431337132
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       5,
+       3
+      ],
+      "median": [
+       -0.18583922606112188,
+       -0.5072135798323416,
+       0.027997309837943907
+      ],
+      "upper_quartile": [
+       -0.3351919006057875,
+       -0.7652845389355791,
+       0.12124159494778727
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [],
+    "pct_median": 0.9946408947285256,
+    "pct_upper_quartile": 2.576728657760269,
+    "pct_max": 3.629652810898352,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.7164952622557816,
+       -7.059702038469708,
+       0.6701895331937635
+      ],
+      "upper_quartile": [
+       -2.561678427122993,
+       -8.769105881882455,
+       0.5470645724854815
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -3.0283289793794337,
+       -12.015381776906654,
+       0.9045434150598988
+      ],
+      "upper_quartile": [
+       -4.777488985745675,
+       -12.209740543830183,
+       0.7450455153895037
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 9559,
+     "glaciers_of_the_product": 9752,
+     "ice_km2": 22116.853448987204,
+     "mapped": -0.6338682556377784,
+     "implied": -0.6398454385366453,
+     "ratio": 1.0094296927566642,
+     "ci95": [
+      0.931,
+      1.091
+     ],
+     "ratio_c_range": [
+      0.8314483791816942,
+      1.280922431636955
+     ]
+    }
+   },
+   "a_none": {
+    "n": 6,
+    "within_band": 5,
+    "median": 0.08380064304719922,
+    "upper_quartile": 0.1635081905312764,
+    "mean": 0.1427567982123267,
+    "max": 0.3831580769887291,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.1304959584710129,
+       -0.25134693459047514,
+       0.08827285339765784
+      ],
+      "upper_quartile": [
+       -0.1402191244246928,
+       -0.2533138803376757,
+       0.15714273628592898
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.1791430749776203,
+       -0.760665143479732,
+       0.06353081425534855
+      ],
+      "upper_quartile": [
+       -0.29696629078228054,
+       -0.7758112634908121,
+       0.11869519203224316
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       5,
+       5
+      ],
+      "median": [
+       -0.1304959584710129,
+       -0.25130834678261155,
+       0.011456113686869468
+      ],
+      "upper_quartile": [
+       -0.1402191244246928,
+       -0.25130834678261155,
+       0.11052081900342967
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       5,
+       3
+      ],
+      "median": [
+       -0.1791430749776203,
+       -0.48952481999306907,
+       0.04838469424426846
+      ],
+      "upper_quartile": [
+       -0.29696629078228054,
+       -0.753092083474192,
+       0.14815989320943448
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [],
+    "pct_median": 1.2797923660149164,
+    "pct_upper_quartile": 3.2356940742816214,
+    "pct_max": 4.165980390340351,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.4313437909693905,
+       -6.774550567183317,
+       1.3850132684981569
+      ],
+      "upper_quartile": [
+       -1.9027130106016408,
+       -8.400884180575709,
+       1.363429887071126
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -2.7431775080930425,
+       -11.730230305620264,
+       1.427002335204698
+      ],
+      "upper_quartile": [
+       -4.1185235692243225,
+       -11.888883528649096,
+       1.5061890710091062
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 11071,
+     "glaciers_of_the_product": 11304,
+     "ice_km2": 22465.895108982444,
+     "mapped": -0.6643331338936018,
+     "implied": -0.6555039014003512,
+     "ratio": 0.986709630992657,
+     "ci95": [
+      0.908,
+      1.07
+     ],
+     "ratio_c_range": [
+      0.8130986106124327,
+      1.2511077842806948
+     ]
+    }
+   },
+   "c_screen": {
+    "n": 6,
+    "within_band": 4,
+    "median": 0.1360924228772201,
+    "upper_quartile": 0.246470919339182,
+    "mean": 0.16011612175712728,
+    "max": 0.35878942452326157,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.0722062915394436,
+       -0.24819622465795876,
+       0.15049071010659787
+      ],
+      "upper_quartile": [
+       -0.035156463322022186,
+       -0.29728081057581157,
+       0.15049071010659787
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.20956474068196454,
+       -0.7624366914416064,
+       0.05213320979519015
+      ],
+      "upper_quartile": [
+       -0.3272122610115904,
+       -0.8236475131454015,
+       0.07300428036519518
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       5,
+       4
+      ],
+      "median": [
+       -0.0722062915394436,
+       -0.2375395227791346,
+       0.17518385653309573
+      ],
+      "upper_quartile": [
+       -0.035156463322022186,
+       -0.2375395227791346,
+       0.17612888125494922
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       5,
+       3
+      ],
+      "median": [
+       -0.20956474068196454,
+       -0.4213133424793514,
+       0.03694701950162277
+      ],
+      "upper_quartile": [
+       -0.3272122610115904,
+       -0.7318312805897089,
+       0.013132260964076936
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [],
+    "pct_median": 1.3029267891011487,
+    "pct_upper_quartile": 2.377728504238606,
+    "pct_max": 4.43298417382968,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.3313966116205016,
+       -11.350387535582092,
+       1.0689983882505008
+      ],
+      "upper_quartile": [
+       -6.7511637407326806,
+       -11.396809631832433,
+       0.7986607731080295
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -5.34537039413258,
+       -13.176645386781177,
+       -0.6537020572283505
+      ],
+      "upper_quartile": [
+       -8.661112580313507,
+       -13.223067483031517,
+       -0.6384821182636404
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 9725,
+     "glaciers_of_the_product": 9918,
+     "ice_km2": 21539.66943387297,
+     "mapped": -0.6362628088841095,
+     "implied": -0.6643919148013303,
+     "ratio": 1.044209885481998,
+     "ci95": [
+      0.966,
+      1.134
+     ],
+     "ratio_c_range": [
+      0.8600142425621535,
+      1.3250251502977521
+     ]
+    }
+   },
+   "c_none": {
+    "n": 6,
+    "within_band": 4,
+    "median": 0.17401407140725686,
+    "upper_quartile": 0.2741187421257271,
+    "mean": 0.18357972673955683,
+    "max": 0.3433867607007375,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.03428464300940684,
+       -0.2193148459535088,
+       0.16927227448187557
+      ],
+      "upper_quartile": [
+       -0.0075086405354770624,
+       -0.26429408691753387,
+       0.14346553880239396
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.17164309215192777,
+       -0.7245150429115697,
+       0.08151052261923014
+      ],
+      "upper_quartile": [
+       -0.29956443822504525,
+       -0.7906607894871238,
+       0.08167402734234641
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       5,
+       4
+      ],
+      "median": [
+       -0.03428464300940684,
+       -0.18941732119924973,
+       0.1873214463733085
+      ],
+      "upper_quartile": [
+       -0.0075086405354770624,
+       -0.1815881895143756,
+       0.17238164919784457
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       5,
+       3
+      ],
+      "median": [
+       -0.17164309215192777,
+       -0.40308866565372564,
+       0.05952525874975095
+      ],
+      "upper_quartile": [
+       -0.29956443822504525,
+       -0.6992713013086668,
+       0.014246693225862778
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [],
+    "pct_median": 1.8312904578404183,
+    "pct_upper_quartile": 2.8544847694344853,
+    "pct_max": 5.592224275573104,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.803032942881232,
+       -10.822023866842821,
+       1.9579008748514535
+      ],
+      "upper_quartile": [
+       -6.274407475536801,
+       -11.298916219648104,
+       1.7893861371420696
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.81700672539331,
+       -12.648281718041906,
+       -0.33763834539858095
+      ],
+      "upper_quartile": [
+       -8.184356315117627,
+       -13.125174070847189,
+       -0.07316585219205685
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 11277,
+     "glaciers_of_the_product": 11510,
+     "ice_km2": 21875.686758166285,
+     "mapped": -0.6665615603076062,
+     "implied": -0.6831129257624279,
+     "ratio": 1.024830963020405,
+     "ci95": [
+      0.946,
+      1.109
+     ],
+     "ratio_c_range": [
+      0.8446947114203457,
+      1.2991409041212354
+     ]
+    }
+   }
+  },
+  "wide": {
+   "n": 13,
+   "samples": [
+    "Kenai Peninsula",
+    "Arctic Canada North",
+    "Greater Caucasus",
+    "European Alps",
+    "Scandinavia",
+    "Juneau Icefield",
+    "Chandra-Bhaga basin",
+    "Ladakh Range",
+    "Southern Andes",
+    "Altai Mountains",
+    "Western China, South Asia West",
+    "Western China, South Asia East",
+    "Svalbard"
+   ],
+   "a_screen": {
+    "n": 13,
+    "within_band": 9,
+    "median": 0.1399574398706903,
+    "upper_quartile": 0.3743927069503532,
+    "mean": 0.3810214653569056,
+    "max": 1.9200594784353027,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.07433916164752183,
+       -0.21454077938481925,
+       0.23804023517871714
+      ],
+      "upper_quartile": [
+       0.07066539199438399,
+       -0.18610125102534206,
+       1.0277521605748576
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.12298627815412924,
+       -0.704508346656241,
+       0.1809826504764797
+      ],
+      "upper_quartile": [
+       -0.08608177436320374,
+       -0.6923630793157171,
+       0.9731478259942504
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       10,
+       5
+      ],
+      "median": [
+       -0.07433916164752183,
+       -0.2032825146036202,
+       0.12694017853167197
+      ],
+      "upper_quartile": [
+       0.07066539199438399,
+       -0.1800054299480404,
+       0.8976992690188982
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       10,
+       3
+      ],
+      "median": [
+       -0.12298627815412924,
+       -0.4424415095103962,
+       0.14520971194308707
+      ],
+      "upper_quartile": [
+       -0.08608177436320374,
+       -0.67447210301985,
+       0.74085023193004
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "Altai Mountains",
+     "Svalbard"
+    ],
+    "pct_median": 1.4065376383794823,
+    "pct_upper_quartile": 3.629652810898352,
+    "pct_max": 8.248216096280359,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.304598518604825,
+       -6.647805294818751,
+       1.2605373542957747
+      ],
+      "upper_quartile": [
+       -1.50875427398491,
+       -7.854750064178228,
+       3.109809011397097
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -2.616432235728477,
+       -11.603485033255698,
+       1.7954197570260817
+      ],
+      "upper_quartile": [
+       -3.7245648326075917,
+       -10.0049940039448,
+       2.969754980172291
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 21834,
+     "glaciers_of_the_product": 22149,
+     "ice_km2": 41931.11523200074,
+     "mapped": -0.6783728911574897,
+     "implied": -0.6041444700449854,
+     "ratio": 0.8905787332010713,
+     "ci95": [
+      0.809,
+      0.983
+     ],
+     "ratio_c_range": [
+      0.7336313052958072,
+      1.1298786140662205
+     ]
+    },
+    "size_classes": [
+     {
+      "set": "wide",
+      "variant": "a_screen",
+      "size": "<=0.5",
+      "n": 12756,
+      "ice_km2": 2465.3521732803974,
+      "mapped": -1.9549378959135288,
+      "implied": -1.8365909756524128,
+      "ci95_lo": 0.817,
+      "ci95_hi": 1.061
+     },
+     {
+      "set": "wide",
+      "variant": "a_screen",
+      "size": "0.5-1",
+      "n": 3504,
+      "ice_km2": 2482.7612473009335,
+      "mapped": -1.5846545558119471,
+      "implied": -1.278624600978326,
+      "ci95_lo": 0.722,
+      "ci95_hi": 0.9
+     },
+     {
+      "set": "wide",
+      "variant": "a_screen",
+      "size": "1-2",
+      "n": 2417,
+      "ice_km2": 3394.7448694780296,
+      "mapped": -1.2769042738615632,
+      "implied": -1.093233304582973,
+      "ci95_lo": 0.777,
+      "ci95_hi": 0.948
+     },
+     {
+      "set": "wide",
+      "variant": "a_screen",
+      "size": "2-5",
+      "n": 1908,
+      "ice_km2": 5903.283363002054,
+      "mapped": -0.9804059461359564,
+      "implied": -0.7975586952359155,
+      "ci95_lo": 0.714,
+      "ci95_hi": 0.922
+     },
+     {
+      "set": "wide",
+      "variant": "a_screen",
+      "size": "5-20",
+      "n": 985,
+      "ice_km2": 9092.591507493253,
+      "mapped": -0.6083358815106675,
+      "implied": -0.5865056597376586,
+      "ci95_lo": 0.84,
+      "ci95_hi": 1.109
+     },
+     {
+      "set": "wide",
+      "variant": "a_screen",
+      "size": ">20",
+      "n": 264,
+      "ice_km2": 18592.382071446067,
+      "mapped": -0.21714670711813075,
+      "implied": -0.20856761138071442,
+      "ci95_lo": 0.758,
+      "ci95_hi": 1.174
+     }
+    ]
+   },
+   "a_none": {
+    "n": 13,
+    "within_band": 10,
+    "median": 0.14578768884827212,
+    "upper_quartile": 0.32851755422945866,
+    "mean": 0.3664331288299084,
+    "max": 1.9001273404958636,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.06850891266994,
+       -0.2331768323723351,
+       0.15494500156071936
+      ],
+      "upper_quartile": [
+       0.024790239273489445,
+       -0.17618071452552272,
+       1.027438072438734
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.11715602917654741,
+       -0.6986780976786592,
+       0.12305041421577817
+      ],
+      "upper_quartile": [
+       -0.13195692708409829,
+       -0.6594371201713225,
+       0.9728337378581268
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       10,
+       5
+      ],
+      "median": [
+       -0.06850891266994,
+       -0.22101610676045136,
+       0.09288330291008165
+      ],
+      "upper_quartile": [
+       0.024790239273489445,
+       -0.1557621409723865,
+       0.8972833101515041
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       10,
+       3
+      ],
+      "median": [
+       -0.11715602917654741,
+       -0.42306340544940796,
+       0.11006527961851613
+      ],
+      "upper_quartile": [
+       -0.13195692708409829,
+       -0.6594371201713225,
+       0.7405361437939163
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "Svalbard"
+    ],
+    "pct_median": 1.5347593021748382,
+    "pct_upper_quartile": 4.165980390340351,
+    "pct_max": 8.32870108712922,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.176376854809469,
+       -6.519583631023395,
+       1.7119113675082316
+      ],
+      "upper_quartile": [
+       -0.9724266945429108,
+       -7.811801480713986,
+       2.51331166006821
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -2.488210571933121,
+       -11.475263369460343,
+       1.9414772236522366
+      ],
+      "upper_quartile": [
+       -3.1882372531655925,
+       -10.722474489578126,
+       2.968756305364386
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 25776,
+     "glaciers_of_the_product": 26177,
+     "ice_km2": 43010.582135102646,
+     "mapped": -0.7118000253679431,
+     "implied": -0.6143132396741716,
+     "ratio": 0.8630418906723435,
+     "ci95": [
+      0.782,
+      0.947
+     ],
+     "ratio_c_range": [
+      0.7119215260932134,
+      1.0931321846794373
+     ]
+    }
+   },
+   "c_screen": {
+    "n": 13,
+    "within_band": 8,
+    "median": 0.19730324458101514,
+    "upper_quartile": 0.35878942452326157,
+    "mean": 0.4508909753313768,
+    "max": 2.425527722253048,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.010995469835648558,
+       -0.21453909093756007,
+       0.24074075621065155
+      ],
+      "upper_quartile": [
+       0.07716204186205738,
+       -0.15573817239446788,
+       1.1340515255772745
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.1483539189781695,
+       -0.7012258697378114,
+       0.13287629976631338
+      ],
+      "upper_quartile": [
+       -0.2148937558275108,
+       -0.6821048749640578,
+       1.0223808676380701
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       10,
+       4
+      ],
+      "median": [
+       -0.010995469835648558,
+       -0.19108942221518835,
+       0.22355988792049003
+      ],
+      "upper_quartile": [
+       0.07716204186205738,
+       -0.16214539083854798,
+       1.0265386291349323
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       10,
+       3
+      ],
+      "median": [
+       -0.1483539189781695,
+       -0.390519601187996,
+       0.0862014387779691
+      ],
+      "upper_quartile": [
+       -0.2148937558275108,
+       -0.7012258697378114,
+       0.7489540214238513
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.6648291806424909,
+    "pct_upper_quartile": 4.161116397268568,
+    "pct_max": 10.058525284163734,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.9694942200791594,
+       -11.30396543933175,
+       1.6240341575748212
+      ],
+      "upper_quartile": [
+       -4.967775847702718,
+       -10.74892967000743,
+       3.6426183715684233
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.983468002591238,
+       -12.814742995239834,
+       -0.6232621792989304
+      ],
+      "upper_quartile": [
+       -6.8777246872835445,
+       -12.575187521206514,
+       2.2504613578271693
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 22675,
+     "glaciers_of_the_product": 22991,
+     "ice_km2": 40910.16059578373,
+     "mapped": -0.6814029450207948,
+     "implied": -0.6270387833721593,
+     "ratio": 0.9202173074743956,
+     "ci95": [
+      0.828,
+      1.03
+     ],
+     "ratio_c_range": [
+      0.7583363771607551,
+      1.1674239556793182
+     ]
+    },
+    "size_classes": [
+     {
+      "set": "wide",
+      "variant": "c_screen",
+      "size": "<=0.5",
+      "n": 13880,
+      "ice_km2": 2573.0985362781303,
+      "mapped": -1.9624766171319932,
+      "implied": -1.8663702409485456,
+      "ci95_lo": 0.856,
+      "ci95_hi": 1.049
+     },
+     {
+      "set": "wide",
+      "variant": "c_screen",
+      "size": "0.5-1",
+      "n": 3429,
+      "ice_km2": 2419.5657397658556,
+      "mapped": -1.545818024442775,
+      "implied": -1.348041208642793,
+      "ci95_lo": 0.788,
+      "ci95_hi": 0.962
+     },
+     {
+      "set": "wide",
+      "variant": "c_screen",
+      "size": "1-2",
+      "n": 2321,
+      "ice_km2": 3257.7314742853473,
+      "mapped": -1.2562766623603725,
+      "implied": -1.147258697234515,
+      "ci95_lo": 0.821,
+      "ci95_hi": 1.015
+     },
+     {
+      "set": "wide",
+      "variant": "c_screen",
+      "size": "2-5",
+      "n": 1834,
+      "ice_km2": 5676.614161172023,
+      "mapped": -0.9729726932302563,
+      "implied": -0.8272814697993555,
+      "ci95_lo": 0.744,
+      "ci95_hi": 0.973
+     },
+     {
+      "set": "wide",
+      "variant": "c_screen",
+      "size": "5-20",
+      "n": 950,
+      "ice_km2": 8775.181871399584,
+      "mapped": -0.6256681340671492,
+      "implied": -0.6012893759137927,
+      "ci95_lo": 0.822,
+      "ci95_hi": 1.125
+     },
+     {
+      "set": "wide",
+      "variant": "c_screen",
+      "size": ">20",
+      "n": 261,
+      "ice_km2": 18207.968812882784,
+      "mapped": -0.2186018467783898,
+      "implied": -0.2129939041076846,
+      "ci95_lo": 0.737,
+      "ci95_hi": 1.253
+     }
+    ]
+   },
+   "c_none": {
+    "n": 13,
+    "within_band": 8,
+    "median": 0.15226704082028253,
+    "upper_quartile": 0.3433867607007375,
+    "mean": 0.448508863117104,
+    "max": 2.427258393173757,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.05603167359638117,
+       -0.21989537092895406,
+       0.26331899545877974
+      ],
+      "upper_quartile": [
+       0.0617593780395333,
+       -0.15311179448641,
+       1.1337372616765837
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.1933901227389021,
+       -0.746262073498544,
+       0.11747363594378929
+      ],
+      "upper_quartile": [
+       -0.2302964196500349,
+       -0.6583692963360156,
+       1.0220666037373793
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       10,
+       4
+      ],
+      "median": [
+       -0.05603167359638117,
+       -0.19678248207132143,
+       0.2257075127125906
+      ],
+      "upper_quartile": [
+       0.0617593780395333,
+       -0.15330969958574575,
+       1.0262243652342415
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       10,
+       3
+      ],
+      "median": [
+       -0.1933901227389021,
+       -0.39951753172463733,
+       0.08849944734677012
+      ],
+      "upper_quartile": [
+       -0.2302964196500349,
+       -0.6796764021553356,
+       0.7491171393213416
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 2.1866208375095404,
+    "pct_upper_quartile": 4.183055635839237,
+    "pct_max": 10.196689180345064,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.4477025632121099,
+       -10.4666934871737,
+       2.0278323135447107
+      ],
+      "upper_quartile": [
+       -4.94583660913205,
+       -10.34513151403754,
+       3.6415951572453866
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.461676345724188,
+       -12.292951338372784,
+       -0.3071984674691608
+      ],
+      "upper_quartile": [
+       -6.855785448712876,
+       -12.171389365236625,
+       2.2494381435041326
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 26220,
+     "glaciers_of_the_product": 26623,
+     "ice_km2": 41844.47116240236,
+     "mapped": -0.7077437862879206,
+     "implied": -0.6405480030671088,
+     "ratio": 0.9050563430966309,
+     "ci95": [
+      0.815,
+      1.004
+     ],
+     "ratio_c_range": [
+      0.7467888244634849,
+      1.146437948278099
+     ]
+    }
+   },
+   "a_screen_nulls": {
+    "relation": 0.3810214653569056,
+    "thinning_of_the_others": 0.5571466785510407,
+    "size_only": 0.57963498789972,
+    "samples_where_relation_is_nearest": 7
+   },
+   "c_screen_nulls": {
+    "relation": 0.4508909753313768,
+    "thinning_of_the_others": 0.7174367305305154,
+    "size_only": 0.7088599468585172,
+    "samples_where_relation_is_nearest": 10
+   }
+  },
+  "wide_without_svalbard": {
+   "n": 12,
+   "samples": [
+    "Kenai Peninsula",
+    "Arctic Canada North",
+    "Greater Caucasus",
+    "European Alps",
+    "Scandinavia",
+    "Juneau Icefield",
+    "Chandra-Bhaga basin",
+    "Ladakh Range",
+    "Southern Andes",
+    "Altai Mountains",
+    "Western China, South Asia West",
+    "Western China, South Asia East"
+   ],
+   "a_screen": {
+    "n": 12,
+    "within_band": 9,
+    "median": 0.13708517601637815,
+    "upper_quartile": 0.2613481360336002,
+    "mean": 0.312662861366348,
+    "max": 1.9200594784353027,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.07721142550183396,
+       -0.22833739339436654,
+       0.12453422152014976
+      ],
+      "upper_quartile": [
+       -0.04237917892236903,
+       -0.19824651836586596,
+       0.6073313527425147
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.12585854200844138,
+       -0.7073806105105531,
+       0.10335512568109094
+      ],
+      "upper_quartile": [
+       -0.19912634527995676,
+       -0.70147202982111,
+       0.5326325125722441
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       5
+      ],
+      "median": [
+       -0.07721142550183396,
+       -0.21222741212819426,
+       0.052970316336681394
+      ],
+      "upper_quartile": [
+       -0.04237917892236903,
+       -0.19216615555992414,
+       0.2831428220943872
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.12585854200844138,
+       -0.4485141431806581,
+       0.0736458067596187
+      ],
+      "upper_quartile": [
+       -0.19912634527995676,
+       -0.704508346656241,
+       0.3447534159881986
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "Altai Mountains"
+    ],
+    "pct_median": 1.2977686500157684,
+    "pct_upper_quartile": 3.1868919450718436,
+    "pct_max": 8.248216096280359,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.4133675069685387,
+       -6.8653432715461795,
+       0.8834774513650423
+      ],
+      "upper_quartile": [
+       -1.9515151398114186,
+       -8.05052319415394,
+       2.1689282542247126
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -2.725201224092191,
+       -11.712254021619412,
+       1.1288671497013518
+      ],
+      "upper_quartile": [
+       -4.1673256984341,
+       -11.203862275927975,
+       2.0604272447586256
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 20767,
+     "glaciers_of_the_product": 21082,
+     "ice_km2": 35370.74238367906,
+     "mapped": -0.6655986424706807,
+     "implied": -0.6745091010870278,
+     "ratio": 1.0133871346000223,
+     "ci95": [
+      0.927,
+      1.112
+     ],
+     "ratio_c_range": [
+      0.8347241319188203,
+      1.2855898671158734
+     ]
+    }
+   },
+   "a_none": {
+    "n": 12,
+    "within_band": 10,
+    "median": 0.12236722595327572,
+    "upper_quartile": 0.2261411588958255,
+    "mean": 0.2968850041401114,
+    "max": 1.9001273404958636,
+    "below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.0919293755649364,
+       -0.23808039841978568,
+       0.08938978919557883
+      ],
+      "upper_quartile": [
+       -0.07758615606014371,
+       -0.20374760318778162,
+       0.5073797424978279
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.14057649207154382,
+       -0.7220985605736555,
+       0.08695127715034494
+      ],
+      "upper_quartile": [
+       -0.23433332241773144,
+       -0.688867853301825,
+       0.42992301328974725
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       5
+      ],
+      "median": [
+       -0.0919293755649364,
+       -0.22101610676045136,
+       0.05566322201297838
+      ],
+      "upper_quartile": [
+       -0.07758615606014371,
+       -0.17417518097045856,
+       0.15494500156071936
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.14057649207154382,
+       -0.4426838942030763,
+       0.10657176590401328
+      ],
+      "upper_quartile": [
+       -0.23433332241773144,
+       -0.6790576089249909,
+       0.19943900272496598
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.4866024456092934,
+    "pct_upper_quartile": 3.917577774605772,
+    "pct_max": 8.32870108712922,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.2245337113750137,
+       -6.615897344154485,
+       1.0709367477674046
+      ],
+      "upper_quartile": [
+       -1.22082931027749,
+       -8.185423369652256,
+       2.0181457182579807
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -2.5363674284986657,
+       -11.523420226025888,
+       1.2577864552745268
+      ],
+      "upper_quartile": [
+       -3.436639868900172,
+       -11.287066149489789,
+       2.2573284332263084
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 24708,
+     "glaciers_of_the_product": 25109,
+     "ice_km2": 36450.05089243588,
+     "mapped": -0.7054234243442528,
+     "implied": -0.6844144930008549,
+     "ratio": 0.9702179845205348,
+     "ci95": [
+      0.889,
+      1.062
+     ],
+     "ratio_c_range": [
+      0.8003289584918795,
+      1.2286732249477836
+     ]
+    }
+   },
+   "c_screen": {
+    "n": 12,
+    "within_band": 8,
+    "median": 0.17746328269634581,
+    "upper_quartile": 0.2868424643247436,
+    "mean": 0.37945138895931346,
+    "max": 2.425527722253048,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.030835431720317885,
+       -0.2254480138483823,
+       0.18467493830439966
+      ],
+      "upper_quartile": [
+       0.0052150816635394,
+       -0.17485916716822145,
+       0.8102242718917119
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.16819388086283882,
+       -0.7224142571464262,
+       0.058353613681144945
+      ],
+      "upper_quartile": [
+       -0.2868407160260288,
+       -0.696445621044373,
+       0.626450452191495
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       4
+      ],
+      "median": [
+       -0.030835431720317885,
+       -0.20674578148777917,
+       0.17518385653309573
+      ],
+      "upper_quartile": [
+       0.0052150816635394,
+       -0.19190533366555196,
+       0.46463242205122635
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.16819388086283882,
+       -0.4213133424793514,
+       0.013729067049721655
+      ],
+      "upper_quartile": [
+       -0.2868407160260288,
+       -0.731974754533303,
+       0.3016358017603541
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.5070890329969906,
+    "pct_upper_quartile": 3.080670382217875,
+    "pct_max": 10.058525284163734,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -2.1272343677246597,
+       -11.30396543933175,
+       1.346516272912661
+      ],
+      "upper_quartile": [
+       -6.048221862753412,
+       -10.928596275532419,
+       1.2130859877526388
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -5.1412081502367375,
+       -13.018905239135677,
+       -0.6841419351577702
+      ],
+      "upper_quartile": [
+       -7.958170702334238,
+       -12.78743008423513,
+       0.802112568470617
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 21603,
+     "glaciers_of_the_product": 21919,
+     "ice_km2": 34348.77268044518,
+     "mapped": -0.652815057568898,
+     "implied": -0.7039044103987325,
+     "ratio": 1.0782600711143102,
+     "ci95": [
+      0.972,
+      1.208
+     ],
+     "ratio_c_range": [
+      0.8885213445786176,
+      1.3678177373657912
+     ]
+    }
+   },
+   "c_none": {
+    "n": 12,
+    "within_band": 8,
+    "median": 0.14039131449753836,
+    "upper_quartile": 0.29992547780520873,
+    "mean": 0.37689695605224216,
+    "max": 2.427258393173757,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.06790739991912534,
+       -0.24209472892324396,
+       0.1700562753879899
+      ],
+      "upper_quartile": [
+       0.018298095144004545,
+       -0.2157357661224382,
+       0.8118184567154383
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.20526584906164627,
+       -0.7581377998212881,
+       0.06586016458482602
+      ],
+      "upper_quartile": [
+       -0.27375770254556364,
+       -0.7244512279104903,
+       0.6280547378683428
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       4
+      ],
+      "median": [
+       -0.06790739991912534,
+       -0.20507558456899802,
+       0.1420428808494203
+      ],
+      "upper_quartile": [
+       0.018298095144004545,
+       -0.19726161365694594,
+       0.4661811115092921
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.20526584906164627,
+       -0.40357972601335823,
+       0.014246693225862778
+      ],
+      "upper_quartile": [
+       -0.27375770254556364,
+       -0.746262073498544,
+       0.30318449121841984
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.7705094712723384,
+    "pct_upper_quartile": 3.3232029757328694,
+    "pct_max": 10.196689180345064,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.863813929449312,
+       -11.298916219648104,
+       1.5509399607394287
+      ],
+      "upper_quartile": [
+       -5.805689269238417,
+       -10.4666934871737,
+       2.3723260894960627
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.87778771196139,
+       -12.709062704609986,
+       -0.5750570193960547
+      ],
+      "upper_quartile": [
+       -7.715638108819244,
+       -12.292951338372784,
+       0.8240518070412857
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 25147,
+     "glaciers_of_the_product": 25550,
+     "ice_km2": 35282.92487533851,
+     "mapped": -0.6848144492537145,
+     "implied": -0.7178805199046332,
+     "ratio": 1.048284715205634,
+     "ci95": [
+      0.947,
+      1.159
+     ],
+     "ratio_c_range": [
+      0.8649831962483033,
+      1.3276493156651947
+     ]
+    }
+   }
+  },
+  "wide_without_western_china": {
+   "n": 11,
+   "samples": [
+    "Kenai Peninsula",
+    "Arctic Canada North",
+    "Greater Caucasus",
+    "European Alps",
+    "Scandinavia",
+    "Juneau Icefield",
+    "Chandra-Bhaga basin",
+    "Ladakh Range",
+    "Southern Andes",
+    "Altai Mountains",
+    "Svalbard"
+   ],
+   "a_screen": {
+    "n": 11,
+    "within_band": 7,
+    "median": 0.1399574398706903,
+    "upper_quartile": 0.45627808970621264,
+    "mean": 0.4242694027514993,
+    "max": 1.9200594784353027,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": false,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.07433916164752183,
+       -0.2387048665997239,
+       0.32861584211544037
+      ],
+      "upper_quartile": [
+       0.15255077475024342,
+       -0.1931195934111207,
+       1.277326805308217
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.12298627815412924,
+       -0.704508346656241,
+       0.2959358064987577
+      ],
+      "upper_quartile": [
+       -0.0041963916073443075,
+       -0.6626537603942448,
+       1.1002176145258926
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       5
+      ],
+      "median": [
+       -0.07433916164752183,
+       -0.2387048665997239,
+       0.2913957612183371
+      ],
+      "upper_quartile": [
+       0.15255077475024342,
+       -0.16376987508527893,
+       1.048884809110909
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.12298627815412924,
+       -0.40665955691866196,
+       0.2959358064987577
+      ],
+      "upper_quartile": [
+       -0.0041963916073443075,
+       -0.6207991741322487,
+       1.0653912347808625
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "Altai Mountains",
+     "Svalbard"
+    ],
+    "pct_median": 3.0050286676903806,
+    "pct_upper_quartile": 4.479631999978224,
+    "pct_max": 8.248216096280359,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -0.7061074892939265,
+       -5.937289927138878,
+       1.7200751938836172
+      ],
+      "upper_quartile": [
+       -0.658775084905038,
+       -7.342908506809224,
+       3.307432747686253
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -1.0179412064175786,
+       -10.0049940039448,
+       1.9903320833278464
+      ],
+      "upper_quartile": [
+       -2.8745856435277197,
+       -9.98785584289182,
+       3.2700230893139253
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 15011,
+     "glaciers_of_the_product": 15326,
+     "ice_km2": 34993.889136725964,
+     "mapped": -0.6892806216147421,
+     "implied": -0.5822399548653993,
+     "ratio": 0.8447066936270684,
+     "ci95": [
+      0.762,
+      0.928
+     ],
+     "ratio_c_range": [
+      0.6962922406671238,
+      1.07081516791892
+     ]
+    }
+   },
+   "a_none": {
+    "n": 11,
+    "within_band": 8,
+    "median": 0.18502866635560877,
+    "upper_quartile": 0.3558378156090939,
+    "mean": 0.4145540431173014,
+    "max": 1.9001273404958636,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.029267935162603342,
+       -0.22101610676045136,
+       0.22938516335492587
+      ],
+      "upper_quartile": [
+       0.05211050065312467,
+       -0.16460603313907274,
+       1.2672036922704355
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.07791505166921076,
+       -0.6594371201713225,
+       0.19258407576672418
+      ],
+      "upper_quartile": [
+       -0.10463666570446306,
+       -0.6559436064568196,
+       1.0900945014881116
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       5
+      ],
+      "median": [
+       -0.029267935162603342,
+       -0.22101610676045136,
+       0.1577280572608622
+      ],
+      "upper_quartile": [
+       0.05211050065312467,
+       -0.1418546585032514,
+       1.0436662085239563
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.07791505166921076,
+       -0.3964558892667339,
+       0.1783162098409382
+      ],
+      "upper_quartile": [
+       -0.10463666570446306,
+       -0.6524500927423168,
+       1.0650771466447388
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "Svalbard"
+    ],
+    "pct_median": 2.287548182057055,
+    "pct_upper_quartile": 4.399745743308737,
+    "pct_max": 8.32870108712922,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": true,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.4235879749272522,
+       -5.769531954264428,
+       2.0431148551543377
+      ],
+      "upper_quartile": [
+       -0.7386613415745256,
+       -7.025001829174363,
+       3.079793952601362
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -1.7354216920509042,
+       -10.722474489578126,
+       2.6251679920299464
+      ],
+      "upper_quartile": [
+       -2.9544719001972073,
+       -9.948860129259531,
+       3.1434525836556357
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 18469,
+     "glaciers_of_the_product": 18870,
+     "ice_km2": 36000.92898881914,
+     "mapped": -0.7294761910665574,
+     "implied": -0.5956991221954103,
+     "ratio": 0.8166121519668059,
+     "ci95": [
+      0.736,
+      0.903
+     ],
+     "ratio_c_range": [
+      0.6739548394984584,
+      1.0335858608702782
+     ]
+    }
+   },
+   "c_screen": {
+    "n": 11,
+    "within_band": 6,
+    "median": 0.19730324458101514,
+    "upper_quartile": 0.5030411949214002,
+    "mean": 0.5122829296102904,
+    "max": 2.425527722253048,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": false,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       -0.010995469835648558,
+       -0.20674578148777917,
+       0.438994250902875
+      ],
+      "upper_quartile": [
+       0.22141381226019602,
+       -0.14208071732944355,
+       1.585219484363388
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.1483539189781695,
+       -0.7012258697378114,
+       0.3016358017603541
+      ],
+      "upper_quartile": [
+       -0.07064198542937217,
+       -0.6684474198990336,
+       1.401445664663171
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       4
+      ],
+      "median": [
+       -0.010995469835648558,
+       -0.14582190767117217,
+       0.4731784791006768
+      ],
+      "upper_quartile": [
+       0.22141381226019602,
+       -0.15222540989621333,
+       1.2480478492054814
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.1483539189781695,
+       -0.3624980647380478,
+       0.42137984056259054
+      ],
+      "upper_quartile": [
+       -0.07064198542937217,
+       -0.7012258697378114,
+       1.013823259059592
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 1.9043846546758108,
+    "pct_upper_quartile": 4.297050285549124,
+    "pct_max": 10.058525284163734,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.7299387460458395,
+       -10.74892967000743,
+       2.440171213433321
+      ],
+      "upper_quartile": [
+       -4.831841959422162,
+       -10.340861142078179,
+       4.016699788448134
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.743912528557917,
+       -12.575187521206514,
+       0.7868926295059069
+      ],
+      "upper_quartile": [
+       -6.741790799002988,
+       -12.167118993277263,
+       2.4502993273677958
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 15775,
+     "glaciers_of_the_product": 16091,
+     "ice_km2": 34019.82383409995,
+     "mapped": -0.6753738828513932,
+     "implied": -0.6073441339054572,
+     "ratio": 0.8992709806030431,
+     "ci95": [
+      0.806,
+      0.996
+     ],
+     "ratio_c_range": [
+      0.7416118288176609,
+      1.1399517753179755
+     ]
+    }
+   },
+   "c_none": {
+    "n": 11,
+    "within_band": 6,
+    "median": 0.24015981798281097,
+    "upper_quartile": 0.496114207739171,
+    "mean": 0.5181380612229539,
+    "max": 2.427258393173757,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": false,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       0.03186110356614727,
+       -0.20507558456899802,
+       0.44054294036094077
+      ],
+      "upper_quartile": [
+       0.2144868250779668,
+       -0.12936034184092166,
+       1.585927687873397
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.10549734557637366,
+       -0.6583692963360156,
+       0.30318449121841984
+      ],
+      "upper_quartile": [
+       -0.0775689726116014,
+       -0.6357300135740716,
+       1.4021538681731802
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       9,
+       4
+      ],
+      "median": [
+       0.03186110356614727,
+       -0.17375905782950146,
+       0.47472716855874253
+      ],
+      "upper_quartile": [
+       0.2144868250779668,
+       -0.12936034184092166,
+       1.2477335853047906
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       9,
+       3
+      ],
+      "median": [
+       -0.10549734557637366,
+       -0.3731911408994666,
+       0.4229285300206563
+      ],
+      "upper_quartile": [
+       -0.0775689726116014,
+       -0.6583692963360156,
+       1.014020228864251
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin"
+    ],
+    "pct_median": 2.3081828106457003,
+    "pct_upper_quartile": 4.88763995570617,
+    "pct_max": 10.196689180345064,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.32614059007595,
+       -10.34513151403754,
+       2.7562349252630907
+      ],
+      "upper_quartile": [
+       -4.241252289265116,
+       -9.98093020817835,
+       4.056020371889996
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.340114372588028,
+       -12.171389365236625,
+       0.8088318680765756
+      ],
+      "upper_quartile": [
+       -6.151201128845942,
+       -11.807188059377435,
+       2.5629130909164077
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0,
+    "pooled": {
+     "units": 18807,
+     "glaciers_of_the_product": 19210,
+     "ice_km2": 34885.611428631746,
+     "mapped": -0.7078008912477517,
+     "implied": -0.6252586032425623,
+     "ratio": 0.8833820513284758,
+     "ci95": [
+      0.792,
+      0.98
+     ],
+     "ratio_c_range": [
+      0.7294202068497103,
+      1.1180578895873594
+     ]
+    }
+   }
+  },
+  "all": {
+   "n": 25,
+   "samples": [
+    "Kenai Peninsula",
+    "Arctic Canada North",
+    "Greater Caucasus",
+    "European Alps",
+    "Scandinavia",
+    "Juneau Icefield",
+    "Chandra-Bhaga basin",
+    "Ladakh Range",
+    "Southern Andes",
+    "Altai Mountains",
+    "Western China, South Asia West",
+    "Western China, South Asia East",
+    "Svalbard",
+    "Three-River Headwaters",
+    "Qilian basins",
+    "Qaidam Basin",
+    "Western China, Central Asia",
+    "New Zealand, one group",
+    "Peru and Bolivia",
+    "European Alps, second group",
+    "West Greenland",
+    "New Zealand, two teams",
+    "Ladakh region",
+    "Hunza basin",
+    "Kamchatka"
+   ],
+   "a_screen": {
+    "n": 25,
+    "within_band": 13,
+    "median": 0.22366661239468255,
+    "upper_quartile": 0.5381634724620721,
+    "mean": 0.41165832796302526,
+    "max": 1.9200594784353027,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": false,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": false,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       0.009370010876470436,
+       -0.14861774865603355,
+       0.31398462987313264
+      ],
+      "upper_quartile": [
+       0.23443615750610286,
+       0.03618874871379696,
+       0.6910823911007311
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.03927710563013698,
+       -0.6207991741322487,
+       0.2959358064987577
+      ],
+      "upper_quartile": [
+       0.07768899114851513,
+       -0.43134876577926584,
+       0.5620378947259174
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       14,
+       5
+      ],
+      "median": [
+       0.009370010876470436,
+       -0.1364570230441498,
+       0.2752603160758204
+      ],
+      "upper_quartile": [
+       0.23443615750610286,
+       0.05440956431835123,
+       0.6166422293065246
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       14,
+       3
+      ],
+      "median": [
+       -0.03927710563013698,
+       -0.24817181088822365,
+       0.2959358064987577
+      ],
+      "upper_quartile": [
+       0.07768899114851513,
+       -0.42465792293764487,
+       0.5968047255013904
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "Altai Mountains",
+     "Svalbard",
+     "Qaidam Basin",
+     "New Zealand, one group",
+     "Peru and Bolivia",
+     "West Greenland",
+     "New Zealand, two teams"
+    ],
+    "pct_median": 3.0050286676903806,
+    "pct_upper_quartile": 5.384532613588751,
+    "pct_max": 10.318975013324263,
+    "pct_below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -0.7061074892939265,
+       -5.897114774870644,
+       1.5320844654991395
+      ],
+      "upper_quartile": [
+       0.24612552870548843,
+       -6.397844546237639,
+       3.764871319770025
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -1.0179412064175786,
+       -10.0049940039448,
+       1.849607375631484
+      ],
+      "upper_quartile": [
+       -1.9696850299171933,
+       -9.380369860736828,
+       3.8032462503694475
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0
+   },
+   "a_none": {
+    "n": 25,
+    "within_band": 14,
+    "median": 0.24202585032037496,
+    "upper_quartile": 0.49615800912865415,
+    "mean": 0.392905545851657,
+    "max": 1.9001273404958636,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": false,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": false,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       0.027729248802162848,
+       -0.14170407124493564,
+       0.24680560521709305
+      ],
+      "upper_quartile": [
+       0.19243069417268494,
+       0.008554684410727986,
+       0.5481780903737028
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.020917867704444565,
+       -0.6024399362065563,
+       0.2500606537778632
+      ],
+      "upper_quartile": [
+       0.035683527815097205,
+       -0.47209842537111935,
+       0.508351489609114
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       14,
+       5
+      ],
+      "median": [
+       0.027729248802162848,
+       -0.1349342034631219,
+       0.23609468271208633
+      ],
+      "upper_quartile": [
+       0.19243069417268494,
+       0.008554684410727986,
+       0.46403817996684954
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       14,
+       3
+      ],
+      "median": [
+       -0.020917867704444565,
+       -0.2599540288218897,
+       0.25677017313502365
+      ],
+      "upper_quartile": [
+       0.035683527815097205,
+       -0.47209842537111935,
+       0.5252484135316484
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "Svalbard",
+     "Qaidam Basin",
+     "New Zealand, one group",
+     "Peru and Bolivia",
+     "West Greenland",
+     "New Zealand, two teams"
+    ],
+    "pct_median": 2.288417079751217,
+    "pct_upper_quartile": 5.275633340420811,
+    "pct_max": 14.690762431374935,
+    "pct_below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.42271907723309,
+       -5.765925853447016,
+       2.032597449065094
+      ],
+      "upper_quartile": [
+       0.13722625553754852,
+       -6.226267635591487,
+       4.472539811113631
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -1.734552794356742,
+       -10.721605591883964,
+       2.2726807112983427
+      ],
+      "upper_quartile": [
+       -2.078584303085133,
+       -8.84404228129483,
+       4.67543131256918
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 1
+   },
+   "c_screen": {
+    "n": 25,
+    "within_band": 13,
+    "median": 0.23406116384492257,
+    "upper_quartile": 0.6652403562877637,
+    "mean": 0.4620457088129221,
+    "max": 2.425527722253048,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": false,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": false,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       0.025762449428258866,
+       -0.15573817239446788,
+       0.438994250902875
+      ],
+      "upper_quartile": [
+       0.3836129736265595,
+       -0.01337298722597502,
+       0.7021932418690274
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.11159599971426207,
+       -0.664467950473904,
+       0.2875990901483807
+      ],
+      "upper_quartile": [
+       0.09155717593699131,
+       -0.43046670101724077,
+       0.6247068121276247
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       14,
+       4
+      ],
+      "median": [
+       0.025762449428258866,
+       -0.1349129847603499,
+       0.44594302525366636
+      ],
+      "upper_quartile": [
+       0.3836129736265595,
+       -0.05154568824141115,
+       0.7278314130173787
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       14,
+       3
+      ],
+      "median": [
+       -0.11159599971426207,
+       -0.329595727371389,
+       0.3016358017603541
+      ],
+      "upper_quartile": [
+       0.09155717593699131,
+       -0.539739689795565,
+       0.5648347927265065
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "New Zealand, one group",
+     "West Greenland"
+    ],
+    "pct_median": 1.9043846546758108,
+    "pct_upper_quartile": 4.43298417382968,
+    "pct_max": 11.489768605350688,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": true,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.7299387460458395,
+       -10.74892967000743,
+       1.7805722946005895
+      ],
+      "upper_quartile": [
+       -4.695908071141607,
+       -9.93279261414893,
+       4.932844620181678
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.743912528557917,
+       -12.575187521206514,
+       0.7242874684552212
+      ],
+      "upper_quartile": [
+       -6.605856910722433,
+       -11.759050465348015,
+       3.5406876064404234
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 0
+   },
+   "c_none": {
+    "n": 25,
+    "within_band": 13,
+    "median": 0.26531065470690185,
+    "upper_quartile": 0.6850557582717425,
+    "mean": 0.4699688744758647,
+    "max": 2.427258393173757,
+    "below": {
+     "replicates": false,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": false,
+     "shared_pairs_one_per_region": false,
+     "shared_pairs_without_alps": false,
+     "shared_pairs_with_control": false,
+     "shared_pairs_all": true
+    },
+    "difference": {
+     "replicates": {
+      "median": [
+       0.05701194029023815,
+       -0.15234235963554185,
+       0.47472716855874253
+      ],
+      "upper_quartile": [
+       0.4034283756105383,
+       0.0038110008454949607,
+       0.6686665484012956
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -0.08034650885228278,
+       -0.6332184596119247,
+       0.4229285300206563
+      ],
+      "upper_quartile": [
+       0.1113725779209701,
+       -0.4298792938428454,
+       0.5911801186598928
+      ]
+     }
+    },
+    "difference_by_region": {
+     "replicates": {
+      "regions": [
+       14,
+       4
+      ],
+      "median": [
+       0.05701194029023815,
+       -0.12936034184092166,
+       0.47472716855874253
+      ],
+      "upper_quartile": [
+       0.4034283756105383,
+       -0.028775651048499107,
+       0.6686665484012956
+      ]
+     },
+     "shared_pairs": {
+      "regions": [
+       14,
+       3
+      ],
+      "median": [
+       -0.08034650885228278,
+       -0.3246251704384486,
+       0.4229285300206563
+      ],
+      "upper_quartile": [
+       0.1113725779209701,
+       -0.5551423536180891,
+       0.5011955845334962
+      ]
+     }
+    },
+    "pct_above_replicate_upper_quartile": [
+     "Chandra-Bhaga basin",
+     "New Zealand, one group",
+     "Peru and Bolivia",
+     "West Greenland"
+    ],
+    "pct_median": 2.3081828106457003,
+    "pct_upper_quartile": 5.592224275573104,
+    "pct_max": 15.896832131933165,
+    "pct_below": {
+     "replicates": true,
+     "replicates_one_per_region": false,
+     "replicates_without_alps": false,
+     "replicates_all_independent": true,
+     "shared_pairs": true,
+     "shared_pairs_one_per_region": true,
+     "shared_pairs_without_alps": true,
+     "shared_pairs_with_control": true,
+     "shared_pairs_all": true
+    },
+    "pct_difference": {
+     "replicates": {
+      "median": [
+       -1.32614059007595,
+       -10.34513151403754,
+       2.428303024092062
+      ],
+      "upper_quartile": [
+       -3.5366679693981826,
+       -8.470258688844003,
+       6.5623657796234145
+      ]
+     },
+     "shared_pairs": {
+      "median": [
+       -4.340114372588028,
+       -12.171389365236625,
+       0.8392717460059957
+      ],
+      "upper_quartile": [
+       -5.446616808979009,
+       -10.296516540043088,
+       4.023298402105422
+      ]
+     }
+    },
+    "pct_above_largest_replicate": 1
+   }
+  }
+ },
+ "band": 0.3,
+ "draws": 10000,
+ "units_measured_all_samples": 85785,
+ "units_measured_distinct": 84462
+}

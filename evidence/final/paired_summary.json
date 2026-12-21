@@ -1,0 +1,634 @@
+{
+ "second_mapping": {
+  "samples": [
+   "European Alps",
+   "Greater Caucasus",
+   "Scandinavia",
+   "Kenai Peninsula",
+   "New Zealand, one group",
+   "Peru and Bolivia",
+   "Three-River Headwaters",
+   "Qaidam Basin",
+   "Qilian basins",
+   "Southern Andes"
+  ],
+  "in_thirteen": [
+   "European Alps",
+   "Greater Caucasus",
+   "Scandinavia",
+   "Kenai Peninsula",
+   "Southern Andes"
+  ],
+  "share_national_inventory": [
+   "Three-River Headwaters",
+   "Qaidam Basin",
+   "Qilian basins"
+  ],
+  "not_independent": [
+   "Kamchatka"
+  ]
+ },
+ "a_screen": {
+  "samples": 10,
+  "below": 9,
+  "exceptions": [
+   "Kenai Peninsula"
+  ],
+  "median_departure": 3.3344789003473467,
+  "median_offset": 9.595994009531545,
+  "max_departure": 7.356147048640356,
+  "median_gain": 5.8983144386971595,
+  "median_gain_interval": [
+   1.8018782682590926,
+   14.567171574835363
+  ],
+  "below_national_once": 7,
+  "samples_national_once": 8,
+  "replicates": 11,
+  "below_per_replicate": 9,
+  "thirteen": 5,
+  "below_thirteen": 4
+ },
+ "a_none": {
+  "samples": 10,
+  "below": 9,
+  "exceptions": [
+   "Kenai Peninsula"
+  ],
+  "median_departure": 4.28384664800401,
+  "median_offset": 9.595994009531545,
+  "max_departure": 14.690762431374935,
+  "median_gain": 5.45966686208134,
+  "median_gain_interval": [
+   0.2578441097997075,
+   12.866619923293925
+  ],
+  "below_national_once": 7,
+  "samples_national_once": 8,
+  "replicates": 11,
+  "below_per_replicate": 9,
+  "thirteen": 5,
+  "below_thirteen": 4
+ },
+ "c_screen": {
+  "samples": 9,
+  "below": 8,
+  "exceptions": [
+   "Kenai Peninsula"
+  ],
+  "median_departure": 4.128951114147302,
+  "median_offset": 13.410888790720444,
+  "max_departure": 9.293597090529463,
+  "median_gain": 6.4581191109975835,
+  "median_gain_interval": [
+   2.765924160844064,
+   18.97854527623509
+  ],
+  "below_national_once": 6,
+  "samples_national_once": 7,
+  "replicates": 10,
+  "below_per_replicate": 9,
+  "thirteen": 4,
+  "below_thirteen": 3
+ },
+ "c_none": {
+  "samples": 9,
+  "below": 8,
+  "exceptions": [
+   "Kenai Peninsula"
+  ],
+  "median_departure": 4.884098555220927,
+  "median_offset": 13.410888790720444,
+  "max_departure": 15.896832131933165,
+  "median_gain": 2.891097282683642,
+  "median_gain_interval": [
+   0.9117153754313407,
+   18.267832492743327
+  ],
+  "below_national_once": 6,
+  "samples_national_once": 7,
+  "replicates": 10,
+  "below_per_replicate": 9,
+  "thirteen": 4,
+  "below_thirteen": 3
+ },
+ "identical_units": {
+  "a_screen": {
+   "samples": 4,
+   "below": 3,
+   "exceptions": [
+    "Kenai Peninsula"
+   ]
+  },
+  "a_none": {
+   "samples": 5,
+   "below": 4,
+   "exceptions": [
+    "Kenai Peninsula"
+   ]
+  },
+  "c_screen": {
+   "samples": 4,
+   "below": 4,
+   "exceptions": []
+  },
+  "c_none": {
+   "samples": 4,
+   "below": 3,
+   "exceptions": [
+    "Kenai Peninsula"
+   ]
+  },
+  "rows": {
+   "European Alps|a_screen": {
+    "units": 2037.0,
+    "mapped_pct": -24.01787999955098,
+    "other_team_pct": -15.96154542306959,
+    "implied_pct": -20.767478000052115,
+    "departure": 3.250401999498866,
+    "gap_between_mappings": 8.056334576481392
+   },
+   "European Alps|a_none": {
+    "units": 2487.0,
+    "mapped_pct": -25.324235060719985,
+    "other_team_pct": -16.796834233104377,
+    "implied_pct": -21.033048498609098,
+    "departure": 4.291186562110887,
+    "gap_between_mappings": 8.527400827615608
+   },
+   "European Alps|c_screen": {
+    "units": 2104.0,
+    "mapped_pct": -25.50772976692074,
+    "other_team_pct": -18.85967910333874,
+    "implied_pct": -20.847959005393765,
+    "departure": 4.659770761526975,
+    "gap_between_mappings": 6.648050663582001
+   },
+   "European Alps|c_none": {
+    "units": 2574.0,
+    "mapped_pct": -26.838964322966167,
+    "other_team_pct": -19.86109454920056,
+    "implied_pct": -21.12470269549986,
+    "departure": 5.714261627466307,
+    "gap_between_mappings": 6.977869773765608
+   },
+   "Greater Caucasus|a_screen": {
+    "units": 1152.0,
+    "mapped_pct": -19.265275416085956,
+    "other_team_pct": -20.82810408304388,
+    "implied_pct": -19.80002481579547,
+    "departure": 0.534749399709515,
+    "gap_between_mappings": 1.5628286669579232
+   },
+   "Greater Caucasus|a_none": {
+    "units": 1515.0,
+    "mapped_pct": -21.588403336077874,
+    "other_team_pct": -22.892697597821037,
+    "implied_pct": -20.363818105405883,
+    "departure": 1.224585230671991,
+    "gap_between_mappings": 1.3042942617431628
+   },
+   "Greater Caucasus|c_screen": {
+    "units": 1153.0,
+    "mapped_pct": -20.146396685742967,
+    "other_team_pct": -22.742507944860115,
+    "implied_pct": -19.800393818107814,
+    "departure": 0.3460028676351534,
+    "gap_between_mappings": 2.596111259117148
+   },
+   "Greater Caucasus|c_none": {
+    "units": 1514.0,
+    "mapped_pct": -22.44138671060571,
+    "other_team_pct": -24.818795625962327,
+    "implied_pct": -20.36108058771434,
+    "departure": 2.0803061228913684,
+    "gap_between_mappings": 2.377408915356618
+   },
+   "Kenai Peninsula|a_screen": {
+    "units": 657.0,
+    "mapped_pct": -7.019223116148541,
+    "other_team_pct": -7.826055912846709,
+    "implied_pct": -10.183811284662717,
+    "departure": 3.164588168514176,
+    "gap_between_mappings": 0.8068327966981679
+   },
+   "Kenai Peninsula|a_none": {
+    "units": 813.0,
+    "mapped_pct": -7.3324791828856615,
+    "other_team_pct": -8.805561516249583,
+    "implied_pct": -10.650506902932253,
+    "departure": 3.318027720046592,
+    "gap_between_mappings": 1.4730823333639211
+   },
+   "Kenai Peninsula|c_screen": {
+    "units": 673.0,
+    "mapped_pct": -8.354441473840923,
+    "other_team_pct": -5.906778557885583,
+    "implied_pct": -10.342525838358062,
+    "departure": 1.9880843645171389,
+    "gap_between_mappings": 2.4476629159553402
+   },
+   "Kenai Peninsula|c_none": {
+    "units": 822.0,
+    "mapped_pct": -8.562427893754332,
+    "other_team_pct": -6.928547172806598,
+    "implied_pct": -10.865555289373683,
+    "departure": 2.3031273956193505,
+    "gap_between_mappings": 1.633880720947734
+   },
+   "New Zealand, one group|a_screen": {
+    "units": 746.0,
+    "mapped_pct": -7.9135183355406165,
+    "other_team_pct": -19.401389117098166,
+    "implied_pct": -14.827454571260587,
+    "departure": 6.91393623571997,
+    "gap_between_mappings": 11.48787078155755
+   },
+   "New Zealand, one group|a_none": {
+    "units": 1461.0,
+    "mapped_pct": -9.0992394542717,
+    "other_team_pct": -22.65873847381282,
+    "implied_pct": -16.861634726400933,
+    "departure": 7.762395272129233,
+    "gap_between_mappings": 13.559499019541121
+   },
+   "New Zealand, one group|c_screen": {
+    "units": 597.0,
+    "mapped_pct": -6.4606808808944844,
+    "other_team_pct": -16.439056152634308,
+    "implied_pct": -15.552942891250643,
+    "departure": 9.092262010356158,
+    "gap_between_mappings": 9.978375271739823
+   },
+   "New Zealand, one group|c_none": {
+    "units": 1455.0,
+    "mapped_pct": -7.895932645577703,
+    "other_team_pct": -20.160550585688434,
+    "implied_pct": -18.132060370344067,
+    "departure": 10.236127724766366,
+    "gap_between_mappings": 12.264617940110732
+   },
+   "Southern Andes|a_none": {
+    "units": 5358.0,
+    "mapped_pct": -15.307375612386101,
+    "other_team_pct": -19.67909446719025,
+    "implied_pct": -11.05250101682977,
+    "departure": 4.2548745955563305,
+    "gap_between_mappings": 4.371718854804149
+   }
+  }
+ },
+ "shared_pairs": {
+  "comparisons": [
+   "S2",
+   "S3",
+   "S4",
+   "S6"
+  ],
+  "a": {
+   "sets": 4,
+   "implied_between_in_sets": 2,
+   "cases": 8,
+   "departure_below_gap": 6,
+   "gap_min": 0.06996620116173768,
+   "gap_max": 1.0581615301839207
+  },
+  "c": {
+   "sets": 4,
+   "implied_between_in_sets": 2,
+   "cases": 8,
+   "departure_below_gap": 6,
+   "gap_min": 0.2556322817647778,
+   "gap_max": 1.177686360489212
+  }
+ },
+ "without_second_mapping": {
+  "samples": [
+   "Arctic Canada North",
+   "Juneau Icefield",
+   "Chandra-Bhaga basin",
+   "Ladakh Range",
+   "Altai Mountains",
+   "Western China, South Asia West",
+   "Western China, South Asia East",
+   "Svalbard"
+  ],
+  "a_screen": {
+   "Arctic Canada North": 0.3509734191888816,
+   "Juneau Icefield": 0.8002821278050001,
+   "Chandra-Bhaga basin": 8.248216096280359,
+   "Ladakh Range": 0.3359328697006303,
+   "Altai Mountains": 5.329611189058096,
+   "Western China, South Asia West": 0.31768558700134464,
+   "Western China, South Asia East": 1.4065376383794796,
+   "Svalbard": 6.269735140936129
+  },
+  "a_none": {
+   "Arctic Canada North": 0.4425632272364757,
+   "Juneau Icefield": 0.8612891788726023,
+   "Chandra-Bhaga basin": 8.32870108712922,
+   "Ladakh Range": 0.6244061838930222,
+   "Altai Mountains": 2.287548182057055,
+   "Western China, South Asia West": 0.11750576499099447,
+   "Western China, South Asia East": 1.5347593021748382,
+   "Svalbard": 6.268736466128225
+  },
+  "c_screen": {
+   "Arctic Canada North": 1.3493488853514908,
+   "Juneau Icefield": 1.256504692850807,
+   "Chandra-Bhaga basin": 10.058525284163736,
+   "Ladakh Range": 4.161116397268568,
+   "Altai Mountains": 1.9043846546758108,
+   "Western China, South Asia West": 0.4493287676006592,
+   "Western China, South Asia East": 0.11349359721008745,
+   "Svalbard": 7.276941772290074
+  },
+  "c_none": {
+   "Arctic Canada North": 1.354398105035136,
+   "Juneau Icefield": 1.297632436469084,
+   "Chandra-Bhaga basin": 10.196689180345066,
+   "Ladakh Range": 4.183055635839237,
+   "Altai Mountains": 2.186620837509542,
+   "Western China, South Asia West": 0.25909515615405343,
+   "Western China, South Asia East": 0.029238869620785035,
+   "Svalbard": 7.275918557967037
+  }
+ },
+ "summed_ratio": {
+  "sets": {
+   "thirteen": {
+    "samples": 13,
+    "ratio": 0.8905787332010713,
+    "samples_resampled": [
+     0.6746896088488367,
+     1.1219536354629576
+    ]
+   },
+   "with_second_mapping": {
+    "samples": 10,
+    "ratio": 0.9190392196979531,
+    "samples_resampled": [
+     0.7949269029443732,
+     1.1106720696502617
+    ]
+   },
+   "second_mapping_within_10pct": {
+    "samples": 5,
+    "ratio": 0.9646631599935706,
+    "samples_resampled": [
+     0.8403575265816128,
+     1.2110540524853335
+    ]
+   },
+   "second_mapping_above_10pct": {
+    "samples": 5,
+    "ratio": 0.7921719809204276,
+    "samples_resampled": [
+     0.6138370175043426,
+     1.198730908149759
+    ]
+   },
+   "without_second_mapping": {
+    "samples": 8,
+    "ratio": 0.8256081623483044,
+    "samples_resampled": [
+     0.49129869251280717,
+     1.226797080689842
+    ]
+   },
+   "thirteen_and_set_aside_above_10pct": {
+    "samples": 19,
+    "ratio": 0.9984746773338044,
+    "samples_resampled": [
+     0.7331648253490913,
+     1.2656381735183524
+    ]
+   },
+   "all_measured": {
+    "samples": 25,
+    "ratio": 0.9599721943157414,
+    "samples_resampled": [
+     0.7432472251684559,
+     1.2109251393824365
+    ]
+   }
+  },
+  "thirteen": 0.8905787332010713,
+  "leave_one_out": {
+   "Kenai Peninsula": 0.8574960827220044,
+   "Arctic Canada North": 0.8862085289279275,
+   "Greater Caucasus": 0.8850591618898582,
+   "European Alps": 0.8933030129854869,
+   "Scandinavia": 0.8730225194820311,
+   "Juneau Icefield": 0.8856384860728425,
+   "Chandra-Bhaga basin": 0.8759601352236952,
+   "Ladakh Range": 0.889973577549595,
+   "Southern Andes": 0.90933720119664,
+   "Altai Mountains": 0.8860174801617638,
+   "Western China, South Asia West": 0.8847913992210793,
+   "Western China, South Asia East": 0.8523243940385095,
+   "Svalbard": 1.0133871346000218
+  },
+  "without_svalbard": 1.0133871346000218,
+  "without_chandra_bhaga": 0.8759601352236952,
+  "without_svalbard_and_chandra_bhaga": 0.9960814153029589,
+  "others_min": 0.8523243940385095,
+  "others_max": 0.90933720119664,
+  "samples_resampled": [
+   0.6733719996486397,
+   1.1207484111507695
+  ],
+  "samples_resampled_without_svalbard": [
+   0.9070483971927006,
+   1.1771634178998378
+  ],
+  "share_of_mapped_loss_svalbard": 0.17234049911395807,
+  "geometric_mean_of_sample_ratios": 1.1277388063411062,
+  "median_of_sample_ratios": 1.0453223613979474
+ },
+ "groups": {
+  "second_mapping_within_10pct": {
+   "samples": 5,
+   "median_factor": 1.1502248440973741,
+   "upper_quartile_factor": 1.2506539973759674,
+   "interval_includes_one": 4
+  },
+  "second_mapping_above_10pct": {
+   "samples": 5,
+   "median_factor": 1.544880018083229,
+   "upper_quartile_factor": 1.8579189953679376,
+   "interval_includes_one": 2
+  },
+  "without_second_mapping": {
+   "samples": 8,
+   "median_factor": 1.1539118857714186,
+   "upper_quartile_factor": 2.021730408657426,
+   "interval_includes_one": 5
+  },
+  "with_second_mapping": {
+   "samples": 10,
+   "median_factor": 1.2420205402351017,
+   "upper_quartile_factor": 1.521669159478965,
+   "interval_includes_one": 6
+  },
+  "thirteen": {
+   "samples": 13,
+   "median_factor": 1.1502248440973741,
+   "upper_quartile_factor": 1.454108076694447,
+   "interval_includes_one": 9
+  }
+ },
+ "coverage": {
+  "tested_share_of_area": 0.16412666653123834,
+  "loss_share_of_regions_with_at_most_7pct_tested": 0.6427428047445588,
+  "regions_with_at_most_7pct_tested": [
+   "Alaska",
+   "Western Canada and US",
+   "Arctic Canada South",
+   "Iceland",
+   "Russian Arctic",
+   "Central Asia",
+   "Low Latitudes",
+   "New Zealand"
+  ]
+ },
+ "consequence_like_for_like": {
+  "specific_mass_change_pct": 1.1890833832296943
+ },
+ "vanished_units": {
+  "units": 1085,
+  "share_of_first_date_ice_pct": 0.3355795780130983,
+  "summed_ratio_with_them": 0.8662874870283019
+ },
+ "inside_samples": {
+  "size": {
+   "classes": [
+    "below 1 km2",
+    "1 to 5 km2",
+    "5 km2 or more"
+   ],
+   "factor": [
+    0.8815748973020765,
+    0.9581545966618585,
+    1.1691910200641469
+   ],
+   "median_relative_ratio": [
+    0.8095535559871986,
+    0.9563663147919231,
+    1.0854918116522598
+   ],
+   "samples_per_class": [
+    13,
+    13,
+    11
+   ],
+   "samples_with_first_and_last_class": 11,
+   "last_class_above_first": 8,
+   "last_class_below_first": 3,
+   "central_value_with_class_factors_pct": -10.577563132517874,
+   "share_of_implied_loss_by_class_all_glaciers": [
+    0.35742753223713286,
+    0.29151713138916674,
+    0.3510553363737004
+   ],
+   "share_of_implied_loss_by_class_samples": [
+    0.30974001692856656,
+    0.32986851346522206,
+    0.36039146960621127
+   ]
+  },
+  "slope": {
+   "classes": [
+    "below 15 degrees",
+    "15 to 25 degrees",
+    "25 degrees or more"
+   ],
+   "factor": [
+    1.1739163379503605,
+    1.0122926403103658,
+    0.7239286529492631
+   ],
+   "median_relative_ratio": [
+    1.2190448534574443,
+    1.0090933107278641,
+    0.7173640838653119
+   ],
+   "samples_per_class": [
+    11,
+    13,
+    13
+   ],
+   "samples_with_first_and_last_class": 11,
+   "last_class_above_first": 1,
+   "last_class_below_first": 10,
+   "central_value_with_class_factors_pct": -10.529553460392945,
+   "share_of_implied_loss_by_class_all_glaciers": [
+    0.33113413194967434,
+    0.4982452311314884,
+    0.15856652545103225
+   ],
+   "share_of_implied_loss_by_class_samples": [
+    0.35552881781766876,
+    0.46610550141019647,
+    0.1783656807721346
+   ]
+  },
+  "change of thinning": {
+   "classes": [
+    "thinning grew",
+    "thinning slowed"
+   ],
+   "factor": [
+    1.078080037302225,
+    0.872579607576682
+   ],
+   "median_relative_ratio": [
+    0.9908286127215518,
+    1.0168399499365741
+   ],
+   "samples_per_class": [
+    13,
+    13
+   ],
+   "samples_with_first_and_last_class": 13,
+   "last_class_above_first": 7,
+   "last_class_below_first": 6
+  },
+  "central_value_pct": -10.473400083617603
+ },
+ "first_design": {
+  "reference": {
+   "thirteen_second_mappings": 0,
+   "seven_second_mappings": 2,
+   "thirteen_two_changes": 4,
+   "seven_two_changes": 4
+  },
+  "either_measure": {
+   "twelve_second_mappings": 0,
+   "six_second_mappings": 0,
+   "twelve_two_changes": 0,
+   "six_two_changes": 2
+  },
+  "without_austria": {
+   "thirteen_two_changes": 1,
+   "seven_two_changes": 2
+  },
+  "span_of_the_conversion": {
+   "10": 8,
+   "12": 5,
+   "15": 2,
+   "20": 0
+  },
+  "without_one_sample": {
+   "Svalbard": 2,
+   "Chandra-Bhaga basin": 2,
+   "both": 4
+  },
+  "chance_of_meeting_the_criterion": {
+   "13 against 6, same distribution": 0.364085,
+   "13 against 4, same distribution": 0.37644,
+   "7 against 6, same distribution": 0.38484,
+   "13 against 6, error 1.5 times larger": 0.09756
+  }
+ }
+}

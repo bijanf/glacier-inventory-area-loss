@@ -1,0 +1,15 @@
+name: glacier-inventory-area-loss
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - geopandas
+  - shapely
+  - scipy
+  - matplotlib
+  - rasterio
+  - cartopy
+  - earthengine-api
+  - pytest
